@@ -1,10 +1,10 @@
 {
-  "version": "1.19.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.0/bundle.zip",
-  "sha256": "4826518dfb26045fe06c37d4df046071af1e602a94c2f0d0abea712697157f1a",
-  "notes": "Αυτόματο email σε πελάτη με ένα OK (μετά: Αρχεία → OneDrive 1 → αποσύνδεση και ξανά σύνδεση), κωδικοί AnyDesk στα μηνύματα, προσχέδιο → προσφορά με επιλογή φωτογραφιών, ρυθμίσεις σε κατηγορίες, νέα μηνύματα site ζωντανά",
+  "version": "1.19.1",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.1/bundle.zip",
+  "sha256": "54c1b809ca0d6490e498c548233691c4100ceb78bbb8c3c041c0eec098fed370",
+  "notes": "Υπάλληλοι: νέα αρχική «Η μέρα μου» και ιστορικό αλλαγών (μεροκάματα, ραντεβού, οδηγοί)· φωτογραφίες συσκευών στα προσχέδια",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.0/TechMate-1.19.0.apk",
   "minNative": "1.19.0",
   "apkSize": 11029375,
-  "sig": "Trbdi7V29lcv19VlPce5NIfuqjJtdVbMrshXqLLUqkdpnjnm2AtRtz385RPVsBOjrYXbozoI2hdccQxe7RqyaA=="
+  "sig": "f0BTMaF9sw4RuHB0grPLl6EhnHfIIBjmj0QEjn42rU5Z1OOprKmmrl1+9O5tr/mWP2xM7l+Zpn8ypLyDXQ+n3w=="
 }

@@ -1,10 +1,10 @@
 {
-  "version": "1.19.1",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.1/bundle.zip",
-  "sha256": "54c1b809ca0d6490e498c548233691c4100ceb78bbb8c3c041c0eec098fed370",
-  "notes": "Υπάλληλοι: νέα αρχική «Η μέρα μου» και ιστορικό αλλαγών (μεροκάματα, ραντεβού, οδηγοί)· φωτογραφίες συσκευών στα προσχέδια",
+  "version": "1.19.2",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.2/bundle.zip",
+  "sha256": "71b123fd4b46650a9721daded36bbfa1109b1960fedaf8c3824137e3763260dd",
+  "notes": "Προσχέδια: ασφαλής αποθήκευση με 💾, μεγαλύτερα και δικά σου εικονίδια, κάμερα, νέος πελάτης και ηλεκτρολόγος, σωστό «πίσω»· πρόσβαση συνεργάτη από την εφαρμογή",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.0/TechMate-1.19.0.apk",
   "minNative": "1.19.0",
   "apkSize": 11029375,
-  "sig": "f0BTMaF9sw4RuHB0grPLl6EhnHfIIBjmj0QEjn42rU5Z1OOprKmmrl1+9O5tr/mWP2xM7l+Zpn8ypLyDXQ+n3w=="
+  "sig": "cptZ+f/SYTNpDgItzDXdTgZKQVmSuxXEv3FThp5IhbFimAd4wRFFcm/HWZWNkTGI65d8aEH93uTDYE0gj6stMA=="
 }

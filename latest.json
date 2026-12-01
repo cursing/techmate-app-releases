@@ -1,10 +1,10 @@
 {
-  "version": "1.19.4",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.4/bundle.zip",
-  "sha256": "ec0a15872cef5cc4cf93fcf97e7897246a74a24213db6b688fbf55e0bc867696",
-  "notes": "Νέα οθόνη Συνεργάτη (απλή, με 5 γρήγορα κουμπιά), τιμολόγια συνεργάτη, αλλαγή ονόματος συνεργάτη, διόρθωση Greeklish, νέα μπάρα υπαλλήλων",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.4/TechMate-1.19.4.apk",
+  "version": "1.19.5",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.5/bundle.zip",
+  "sha256": "dc4fbc458d3034b3e8a592201908625ccc0a8e94abec3a4901574f87992e1b0d",
+  "notes": "Ο βοηθός δεν «κολλάει» όταν αργεί το Gemini: αλλάζει μοντέλο και το δείχνει",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.5/TechMate-1.19.5.apk",
   "minNative": "1.19.0",
-  "apkSize": 11128227,
-  "sig": "/uH7N/FcOv3lKzMyI9SipgXCz19hXLYAEN2cajpvAg6JWFew5lDYOnlUK3oTXAZsAwm0zEHLsqamcqsc4Hhs7w=="
+  "apkSize": 11128443,
+  "sig": "wUA+Tmqm/RSzfslPYjYI3K4SZpozz+OPA2dKNN7Unpa087ErJAVjI0ntxfjSlIa4M45KN6ENhKu86avx4hN7UA=="
 }

@@ -1,10 +1,10 @@
 {
-  "version": "1.20.2",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.2/bundle.zip",
-  "sha256": "eb8ec848a6a4d1069b54aa57abb9122a7a7c357359ea559101e2e4f3efc349e6",
-  "notes": "Συντήρηση & χώρος, live προσφορά με ένα πάτημα, προσχέδια σε υπάλληλο, αποδοχή ραντεβού, φωτεινά θέματα και μαύρο/κίτρινο",
+  "version": "1.20.3",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.3/bundle.zip",
+  "sha256": "00907aa9cce5ab26e0f4b26c01bca089cb9dfebcefd86fb2a5cb16f666fb2249",
+  "notes": "Απλές κατηγορίες χωρίς υποκατηγορίες",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.0/TechMate-1.20.0.apk",
   "minNative": "1.20.0",
   "apkSize": 11137589,
-  "sig": "+2/g/u4CtjTXvlYlQNl0yCaC5BfTPyZRBrJJTdSExb4Tu8Cmn//zYYF3sDFCO1aUc+D6o4sNxi9TgxVi4VpRmg=="
+  "sig": "DCSxHTF3O3vO6J4uQeZnluK5JbEAz8kNtv+49uTMtZPDOFTCMfia93OvrdBdJO/C0E3TcdRHHoLWp62mQ7DcWQ=="
 }

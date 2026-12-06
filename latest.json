@@ -1,10 +1,10 @@
 {
-  "version": "1.19.6",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.6/bundle.zip",
-  "sha256": "443a5df3c301aa706e7d77c3eda52872f21362d2124a816e1be8f757a3fe1422",
-  "notes": "Χωρίς σήμα: ο βοηθός, τα τιμολόγια και το email δείχνουν καθαρό μήνυμα",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.6/TechMate-1.19.6.apk",
-  "minNative": "1.19.6",
-  "apkSize": 11128695,
-  "sig": "ZUAyMeBFBfYPdZrfagC7qul0zqKXL6C/+ucPhUg/Ffqn7q55/GmlDHJxMHjwcOM+hjxlIhbMGxV7oXEhWKUNUw=="
+  "version": "1.19.7",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.7/bundle.zip",
+  "sha256": "6434a331ef3db25a97c726b555f8047d2ab8766fcc2d6ea645de1948c40be811",
+  "notes": "Εξοπλισμός από σημάδια φωτογραφιών προς προσφορά, νέα εικονίδια, χωρίς σήμα",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.7/TechMate-1.19.7.apk",
+  "minNative": "1.19.7",
+  "apkSize": 11129543,
+  "sig": "oWVvUTEjcFzm+okgYEK99OWp/5wnqzaSufzyfGcpAZ/Ck21lJOMjBWlXMAXjpZsmmSG6fLhBUImwXh1oo7Uc1A=="
 }

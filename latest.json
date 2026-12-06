@@ -1,10 +1,10 @@
 {
-  "version": "1.19.8",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.8/bundle.zip",
-  "sha256": "a1a879997c8337162bf1dbfa940c6177d9c63111b6a9328974febc59daf17b33",
-  "notes": "Αντιστοίχιση ειδών σημαδιών με προϊόντα καταλόγου",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.8/TechMate-1.19.8.apk",
-  "minNative": "1.19.8",
-  "apkSize": 11130687,
-  "sig": "W5nUQZaW0zESM7pequ5xTHK3c+HnreKsIiUL+OhN9BXrbx0qzf31ob4V9iZ78ZI6AzkYyDHNxJATHi2SF/BqFg=="
+  "version": "1.19.9",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.9/bundle.zip",
+  "sha256": "2f23cdb519c3b5ada8f4e2ed8df69d559e34380ce7d0eff80822ee488ad75b0d",
+  "notes": "Υπενθύμιση spam στα email, badge email, ειδοποίηση για νέα εργασία (υπάλληλοι), προμηθευτής από link, νέα presets",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.9/TechMate-1.19.9.apk",
+  "minNative": "1.19.9",
+  "apkSize": 11137511,
+  "sig": "J/sft18EvQylhxihulbiVNvu/nGZwLzaulYFZnNC0NmHcGAI3U29/60/hxzNwPi6alenStW9ZicxkrBQA7ZPPg=="
 }

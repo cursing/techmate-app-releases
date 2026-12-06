@@ -1,10 +1,10 @@
 {
-  "version": "1.20.1",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.1/bundle.zip",
-  "sha256": "2a5cafd5673ca34eef16590f1bd07b79186dd483e45e41e312224bdf1f69f9d7",
-  "notes": "Συντεταγμένες/Maps στη διεύθυνση, έτοιμες κατηγορίες καταλόγου με υποκατηγορίες και εικονίδια",
+  "version": "1.20.2",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.2/bundle.zip",
+  "sha256": "eb8ec848a6a4d1069b54aa57abb9122a7a7c357359ea559101e2e4f3efc349e6",
+  "notes": "Συντήρηση & χώρος, live προσφορά με ένα πάτημα, προσχέδια σε υπάλληλο, αποδοχή ραντεβού, φωτεινά θέματα και μαύρο/κίτρινο",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.0/TechMate-1.20.0.apk",
   "minNative": "1.20.0",
   "apkSize": 11137589,
-  "sig": "+7VZ0iL4GKK9jrI84kz2jA9aV65LvxZ/K6bOagZqYlqNM7/ZJGrYhzzLodZe2JVzWN7L1S0uetP7euDRzaBbrQ=="
+  "sig": "+2/g/u4CtjTXvlYlQNl0yCaC5BfTPyZRBrJJTdSExb4Tu8Cmn//zYYF3sDFCO1aUc+D6o4sNxi9TgxVi4VpRmg=="
 }

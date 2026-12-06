@@ -1,10 +1,10 @@
 {
-  "version": "1.19.10",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.10/bundle.zip",
-  "sha256": "caf012a7a011e6b7d3940b48deeb4dfca01efd82f65be8f5f72f8c879e893739",
-  "notes": "Cloud ανά σκοπό, φωτογραφίες έργων στο Cloud 2, backup στο Cloud 1, layout κίτρινο/γκρι, καθαρό ποσό, λίστα παραγγελίας",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.19.9/TechMate-1.19.9.apk",
-  "minNative": "1.19.9",
-  "apkSize": 11137511,
-  "sig": "L3QyLXe8mQ+N4beWboW3U5KUXMVadptLSOKbBZfki0OWRiQg7F7ZTzeWQkTFBL6tIZt78o1adGL62QMvVf6mbA=="
+  "version": "1.20.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.0/bundle.zip",
+  "sha256": "400f6b99a2cf23dd171c7869d3f3784c3461367abaa66b8ddaa543c54d743999",
+  "notes": "Ήχοι και δονήσεις (και στο widget), οδηγίες σε πολλούς πελάτες, ολοκλήρωση εγκατάστασης χωρίς υπόλοιπα, υποκατηγορίες καταλόγου",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.0/TechMate-1.20.0.apk",
+  "minNative": "1.20.0",
+  "apkSize": 11137589,
+  "sig": "kBLPvg252XTrelQVisD0jyEtELtKKa9sY6VXggSCy8o3ZiZP5Tv7QNIz3bx16jqMdsO+YH8l5PJrK5jwdchacg=="
 }

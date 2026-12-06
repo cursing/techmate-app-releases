@@ -1,10 +1,10 @@
 {
-  "version": "1.20.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.0/bundle.zip",
-  "sha256": "400f6b99a2cf23dd171c7869d3f3784c3461367abaa66b8ddaa543c54d743999",
-  "notes": "Ήχοι και δονήσεις (και στο widget), οδηγίες σε πολλούς πελάτες, ολοκλήρωση εγκατάστασης χωρίς υπόλοιπα, υποκατηγορίες καταλόγου",
+  "version": "1.20.1",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.1/bundle.zip",
+  "sha256": "2a5cafd5673ca34eef16590f1bd07b79186dd483e45e41e312224bdf1f69f9d7",
+  "notes": "Συντεταγμένες/Maps στη διεύθυνση, έτοιμες κατηγορίες καταλόγου με υποκατηγορίες και εικονίδια",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.0/TechMate-1.20.0.apk",
   "minNative": "1.20.0",
   "apkSize": 11137589,
-  "sig": "kBLPvg252XTrelQVisD0jyEtELtKKa9sY6VXggSCy8o3ZiZP5Tv7QNIz3bx16jqMdsO+YH8l5PJrK5jwdchacg=="
+  "sig": "+7VZ0iL4GKK9jrI84kz2jA9aV65LvxZ/K6bOagZqYlqNM7/ZJGrYhzzLodZe2JVzWN7L1S0uetP7euDRzaBbrQ=="
 }

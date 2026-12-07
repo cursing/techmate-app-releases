@@ -1,10 +1,10 @@
 {
-  "version": "1.20.7",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.7/bundle.zip",
-  "sha256": "3832d8cdd9fa9163398149e44d71c44f3ac72b6cb6576b8f0bb8ebddec0cf86b",
-  "notes": "Ήχος και μήνυμα στην ενημέρωση · Αρχική στο άνοιγμα · πιο γρήγορη φόρτωση",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.7/TechMate-1.20.7.apk",
+  "version": "1.20.8",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.8/bundle.zip",
+  "sha256": "3ab015b8205ad607b7e587344e77559b1cf76e3f7824be3326294bb51a3a21dd",
+  "notes": "Χρώματα εταιρείας από τις Ρυθμίσεις (ίδια σε site, PWA, APK, PDF και live προσφορά). Σημειώσεις: το χρώμα φαίνεται και τα γράμματα διαβάζονται σε σκοτεινό θέμα. Widget: σκούρες γραμμές σε κάθε σκούρο θέμα — θέλει εγκατάσταση του νέου APK.",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.8/TechMate-1.20.8.apk",
   "minNative": "1.20.0",
-  "apkSize": 11148757,
-  "sig": "y23+AuH+nuJ8Aj5YpydcbsI7HeSKUFzHhA2TtUNfKEQIyD1kUoj+UgE8393k9Pf/bwniG6HQXWc0z9cMSEJhRQ=="
+  "apkSize": 11163701,
+  "sig": "NRNqyWnaTTXdHPJ4bq674gEUr/1e2NlOeFVGH7XCa/6geUyvMNgTyeIEmc632uy09d4Ax+upDcUPek6ZouogYw=="
 }

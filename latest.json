@@ -1,10 +1,10 @@
 {
-  "version": "1.20.8",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.8/bundle.zip",
-  "sha256": "3ab015b8205ad607b7e587344e77559b1cf76e3f7824be3326294bb51a3a21dd",
-  "notes": "Χρώματα εταιρείας από τις Ρυθμίσεις (ίδια σε site, PWA, APK, PDF και live προσφορά). Σημειώσεις: το χρώμα φαίνεται και τα γράμματα διαβάζονται σε σκοτεινό θέμα. Widget: σκούρες γραμμές σε κάθε σκούρο θέμα — θέλει εγκατάσταση του νέου APK.",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.8/TechMate-1.20.8.apk",
+  "version": "1.20.11",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.11/bundle.zip",
+  "sha256": "2a8feef17dc0a0018519989b9e87e923e15da7750a1e7f6af3e0d14816146715",
+  "notes": "Διορθώσεις: η εφαρμογή δεν παγώνει πια όταν είναι ανοιχτό παράθυρο επιβεβαίωσης (πίσω και Escape το κλείνουν). Αποθήκευση νέου πελάτη που δεν γινόταν. Βεβαίωση εγκατάστασης: «makeCertPdf is not a function». Έλεγχος ενημέρωσης: όριο 15 δευτερολέπτων και μήνυμα σε κάθε περίπτωση.",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.11/TechMate-1.20.11.apk",
   "minNative": "1.20.0",
-  "apkSize": 11163701,
-  "sig": "NRNqyWnaTTXdHPJ4bq674gEUr/1e2NlOeFVGH7XCa/6geUyvMNgTyeIEmc632uy09d4Ax+upDcUPek6ZouogYw=="
+  "apkSize": 11171159,
+  "sig": "q3NTPzU6nSJLENCzqBA/vx2D4ZhMBgHlI9oeweYVGBxUnGhips2FXJYOEoE5EPruk0DSHcelpSsh/hOa22tZGA=="
 }

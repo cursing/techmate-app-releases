@@ -1,10 +1,10 @@
 {
-  "version": "1.20.11",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.11/bundle.zip",
-  "sha256": "2a8feef17dc0a0018519989b9e87e923e15da7750a1e7f6af3e0d14816146715",
-  "notes": "Διορθώσεις: η εφαρμογή δεν παγώνει πια όταν είναι ανοιχτό παράθυρο επιβεβαίωσης (πίσω και Escape το κλείνουν). Αποθήκευση νέου πελάτη που δεν γινόταν. Βεβαίωση εγκατάστασης: «makeCertPdf is not a function». Έλεγχος ενημέρωσης: όριο 15 δευτερολέπτων και μήνυμα σε κάθε περίπτωση.",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.11/TechMate-1.20.11.apk",
+  "version": "1.20.12",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.12/bundle.zip",
+  "sha256": "c73064021050c392f4694b4e2270aa4d693828f0b4a8d7a956badbee98813f19",
+  "notes": "Γενικός έλεγχος. Βρέθηκε η αιτία που πάγωναν τα κουμπιά σε όλη την εφαρμογή: ένα άκυρο CSS selector στον κατάλογο έσκαγε σε κάθε πάτημα και σταματούσε όλη τη σειρά των χειριστών. Μπήκε και προστασία ώστε ένα σφάλμα σε ένα σημείο να μην ακινητοποιεί τα υπόλοιπα κουμπιά. Επίσης: παράθυρα που δεν έκλειναν με «πίσω», σφάλμα στο άνοιγμα καταλόγου και στα προσχέδια.",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.12/TechMate-1.20.12.apk",
   "minNative": "1.20.0",
-  "apkSize": 11171159,
-  "sig": "q3NTPzU6nSJLENCzqBA/vx2D4ZhMBgHlI9oeweYVGBxUnGhips2FXJYOEoE5EPruk0DSHcelpSsh/hOa22tZGA=="
+  "apkSize": 11171259,
+  "sig": "C4ywSgH+vJQnAa4GoSihD9f5c6eI7XLaJH2ESgu96ae4kiNUD/yVGWjdwyAkrGEwzKNSd9x7kZyoV9VO6i3Z/g=="
 }

@@ -1,10 +1,10 @@
 {
-  "version": "1.20.5",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.5/bundle.zip",
-  "sha256": "5874c6413ea2799227ed238c207b6211b1f9d79c3ef60fe17c98ade7cfeef3c4",
-  "notes": "Σημειώσεις στην κάτω μπάρα · το κουμπί ενημέρωσης δείχνει πάντα τι έγινε",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.0/TechMate-1.20.0.apk",
+  "version": "1.20.6",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.6/bundle.zip",
+  "sha256": "3f0272af60d02d7ac6dc9c1fd2daee946c0c5877fd4198c45f4c9ae96fd68b91",
+  "notes": "Η ενημέρωση δείχνει πάντα τι έγινε · πιο γρήγορο άνοιγμα",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.6/TechMate-1.20.6.apk",
   "minNative": "1.20.0",
-  "apkSize": 11137589,
-  "sig": "4CGd+2UUOe5pnkUH3tMo3obWJBkea7CIn1scPjfKsJ6O2cGz9Hk546vDKgq+SU212qSERsliLXGD/O9SucTYhA=="
+  "apkSize": 11148201,
+  "sig": "87peqGc2tCqI8O+sT1OSDeMOd4102+7J8FwD9cqCSXm4DSgPZuMOSB43SB5d1XrrU4qrkpLn8MU6QERn7VcEhw=="
 }

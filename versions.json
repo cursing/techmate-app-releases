@@ -1,0 +1,96 @@
+{
+ "keep": 15,
+ "note": "Κρατάμε τις 15 νεότερες εκδόσεις. Οι παλιότερες διαγράφονται αυτόματα σε κάθε δημοσίευση.",
+ "versions": [
+  {
+   "version": "1.20.12",
+   "dir": "v1.20.12",
+   "bundle": true,
+   "apk": "TechMate-1.20.12.apk"
+  },
+  {
+   "version": "1.20.11",
+   "dir": "v1.20.11",
+   "bundle": true,
+   "apk": "TechMate-1.20.11.apk"
+  },
+  {
+   "version": "1.20.8",
+   "dir": "v1.20.8",
+   "bundle": true,
+   "apk": "TechMate-1.20.8.apk"
+  },
+  {
+   "version": "1.20.7",
+   "dir": "v1.20.7",
+   "bundle": true,
+   "apk": "TechMate-1.20.7.apk"
+  },
+  {
+   "version": "1.20.6",
+   "dir": "v1.20.6",
+   "bundle": true,
+   "apk": "TechMate-1.20.6.apk"
+  },
+  {
+   "version": "1.20.5",
+   "dir": "v1.20.5",
+   "bundle": true,
+   "apk": ""
+  },
+  {
+   "version": "1.20.4",
+   "dir": "v1.20.4",
+   "bundle": true,
+   "apk": ""
+  },
+  {
+   "version": "1.20.3",
+   "dir": "v1.20.3",
+   "bundle": true,
+   "apk": ""
+  },
+  {
+   "version": "1.20.2",
+   "dir": "v1.20.2",
+   "bundle": true,
+   "apk": ""
+  },
+  {
+   "version": "1.20.1",
+   "dir": "v1.20.1",
+   "bundle": true,
+   "apk": ""
+  },
+  {
+   "version": "1.20.0",
+   "dir": "v1.20.0",
+   "bundle": true,
+   "apk": "TechMate-1.20.0.apk"
+  },
+  {
+   "version": "1.19.10",
+   "dir": "v1.19.10",
+   "bundle": true,
+   "apk": ""
+  },
+  {
+   "version": "1.19.9",
+   "dir": "v1.19.9",
+   "bundle": true,
+   "apk": "TechMate-1.19.9.apk"
+  },
+  {
+   "version": "1.19.8",
+   "dir": "v1.19.8",
+   "bundle": true,
+   "apk": "TechMate-1.19.8.apk"
+  },
+  {
+   "version": "1.19.7",
+   "dir": "v1.19.7",
+   "bundle": true,
+   "apk": "TechMate-1.19.7.apk"
+  }
+ ]
+}

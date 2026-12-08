@@ -1,10 +1,10 @@
 {
-  "version": "1.21.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.21.0/bundle.zip",
-  "sha256": "b39965664c6e22f27745f04741f80fd552d37a740f2c38dfc32fe34e3cdc2ceb",
-  "notes": "Ανάγνωση με φωνή στον βοηθό, προσχέδιο με φωτογραφία και σημάδια επί τόπου, κάτοψη με πολλές φωτογραφίες, κάδος σημειώσεων, αρχειοθέτηση με κουμπί, λήξη live προσφοράς με παράταση",
+  "version": "1.21.1",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.21.1/bundle.zip",
+  "sha256": "2d43ca7e3a52ef6115d712f95edcc287b51cfe5bff1753bb12228df927d69e47",
+  "notes": "Η ανάγνωση λέει ακριβώς τη δική σου πρόταση· πιο αξιόπιστη επιβεβαίωση με «ναι»",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.21.0/TechMate-1.21.0.apk",
   "minNative": "1.20.0",
   "apkSize": 11187243,
-  "sig": "73Ui0hqqRbx5rRUZB43RAa5yePCNFjEuVrFTtqlUzE/o5jeOAEGq4snocKHuo8OHkJ5jPKh+27/4EGvyWOW5BQ=="
+  "sig": "16TovGmqUBr6Vhukl2RPk7EV+I7F7C5I8GTVjmIe6X4L8BoQpYTHaNETHuKjcc1DPQGwY29jCjfWCm30ygME9A=="
 }

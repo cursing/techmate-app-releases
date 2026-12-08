@@ -1,10 +1,10 @@
 {
-  "version": "1.20.12",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.12/bundle.zip",
-  "sha256": "c73064021050c392f4694b4e2270aa4d693828f0b4a8d7a956badbee98813f19",
-  "notes": "Γενικός έλεγχος. Βρέθηκε η αιτία που πάγωναν τα κουμπιά σε όλη την εφαρμογή: ένα άκυρο CSS selector στον κατάλογο έσκαγε σε κάθε πάτημα και σταματούσε όλη τη σειρά των χειριστών. Μπήκε και προστασία ώστε ένα σφάλμα σε ένα σημείο να μην ακινητοποιεί τα υπόλοιπα κουμπιά. Επίσης: παράθυρα που δεν έκλειναν με «πίσω», σφάλμα στο άνοιγμα καταλόγου και στα προσχέδια.",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.20.12/TechMate-1.20.12.apk",
+  "version": "1.21.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.21.0/bundle.zip",
+  "sha256": "b39965664c6e22f27745f04741f80fd552d37a740f2c38dfc32fe34e3cdc2ceb",
+  "notes": "Ανάγνωση με φωνή στον βοηθό, προσχέδιο με φωτογραφία και σημάδια επί τόπου, κάτοψη με πολλές φωτογραφίες, κάδος σημειώσεων, αρχειοθέτηση με κουμπί, λήξη live προσφοράς με παράταση",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.21.0/TechMate-1.21.0.apk",
   "minNative": "1.20.0",
-  "apkSize": 11171259,
-  "sig": "C4ywSgH+vJQnAa4GoSihD9f5c6eI7XLaJH2ESgu96ae4kiNUD/yVGWjdwyAkrGEwzKNSd9x7kZyoV9VO6i3Z/g=="
+  "apkSize": 11187243,
+  "sig": "73Ui0hqqRbx5rRUZB43RAa5yePCNFjEuVrFTtqlUzE/o5jeOAEGq4snocKHuo8OHkJ5jPKh+27/4EGvyWOW5BQ=="
 }

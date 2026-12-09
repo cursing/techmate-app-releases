@@ -1,10 +1,10 @@
 {
-  "version": "1.22.2",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.22.2/bundle.zip",
-  "sha256": "3281e62f2ff73c70358aa2dc08558fff104a10b72b42dede168280eaf4d183d0",
-  "notes": "Αποδοχή/απόρριψη ραντεβού από υπαλλήλους · φωνητικός: «ναι», «διόρθωση», ειδοποίηση σε ώρα · προσχέδια χωρίς ίντερνετ (ανέβασμα στο Wi-Fi) · εικονίδια προσχεδίων από τον κατάλογο · τιμολόγια χωρίς σύνδεση · ✏️ συνεργάτες από τη λίστα",
+  "version": "1.22.3",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.22.3/bundle.zip",
+  "sha256": "4171a8d65d05da038b00e810c21aa88cf37288c3576d971fb6459eb899a15417",
+  "notes": "Φωνητικός: σωστή ώρα και υπενθύμιση · Προσχέδια: δεν πηγαίνει στο «Τι χρειάζεται» · Αρχική: φωτογραφίες/τιμολόγια που δεν ανέβηκαν και live που έληξαν · Πελάτες: παλιό υπόλοιπο, έκπτωση, είσπραξη · Live κλείνει στην ολοκλήρωση · Σημειώσεις σκούρες",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.21.0/TechMate-1.21.0.apk",
   "minNative": "1.20.0",
   "apkSize": 11187243,
-  "sig": "vXgT5/Eg7Dy2LrRx3it1DaCR7tGPcCRxvEERU8i27a8gPEcrCbfVQU4FJxZMAVwtb4NWgXpmw0MrfbG8IDttxw=="
+  "sig": "RvFAkY3bwAH047x8FiU/P2+MKvtV4Qhgk/40OiQoAlGahJ7EYHfCO5TnglFiVsF7USObfWH+Jk2B/Zij5xJJiA=="
 }

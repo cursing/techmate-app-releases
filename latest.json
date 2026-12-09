@@ -1,10 +1,10 @@
 {
-  "version": "1.21.2",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.21.2/bundle.zip",
-  "sha256": "994a36d208e5629b343aa203171dbed5a815416acf5d19fd4e6b868d0a3dbe3d",
-  "notes": "Διόρθωση: η απάντηση «ναι» μετά την ανάγνωση δεν έφτανε ποτέ στον βοηθό",
+  "version": "1.22.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.22.0/bundle.zip",
+  "sha256": "e5c1e8856f7a6375903548b423b6739c0ccb88c04dfe79a669f344be19400c14",
+  "notes": "Κοινό PDF πολλών προσφορών, προσθήκη αντικειμένου στην αποθήκη με barcode και φωτογραφία, γρηγορότερο άνοιγμα με οθόνη φόρτωσης, παράθυρο «τι άλλαξε» μετά από ενημέρωση",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.21.0/TechMate-1.21.0.apk",
   "minNative": "1.20.0",
   "apkSize": 11187243,
-  "sig": "bc1UiNp7l/gFWaLX3dgqZgw1YHyC+3Zz7snKcmI4fXSiIeDAP86gHqm+ZFnBMDN6BnDG2nOpZRtIeZmeCV67pQ=="
+  "sig": "GHHuZYejsYSOYlhEH0bN62qqHny0AtZx+g9GHuWXJZygm0/VsXkFBAmDEB6brJjt1ECXs9/gBifiMOTE091HjA=="
 }

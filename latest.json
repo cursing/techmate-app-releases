@@ -1,10 +1,10 @@
 {
-  "version": "1.22.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.22.0/bundle.zip",
-  "sha256": "e5c1e8856f7a6375903548b423b6739c0ccb88c04dfe79a669f344be19400c14",
-  "notes": "Κοινό PDF πολλών προσφορών, προσθήκη αντικειμένου στην αποθήκη με barcode και φωτογραφία, γρηγορότερο άνοιγμα με οθόνη φόρτωσης, παράθυρο «τι άλλαξε» μετά από ενημέρωση",
+  "version": "1.22.1",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.22.1/bundle.zip",
+  "sha256": "dcb09f10efe63c9e619024fd45a440cc2dbf416974bd3f619d1346af24bc841b",
+  "notes": "Γρηγορότερο άνοιγμα: ο έλεγχος λογαριασμού δεν κρατάει πια κλειστή την οθόνη",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.21.0/TechMate-1.21.0.apk",
   "minNative": "1.20.0",
   "apkSize": 11187243,
-  "sig": "GHHuZYejsYSOYlhEH0bN62qqHny0AtZx+g9GHuWXJZygm0/VsXkFBAmDEB6brJjt1ECXs9/gBifiMOTE091HjA=="
+  "sig": "PoXBcQbQMwAJ9Dua+3SfOo9lRLVFVDHBI7M8U+cdijApLjfFHuCENq4pYJ0/Ae91GbhMwaslEwZ2oyTvfWRzRQ=="
 }

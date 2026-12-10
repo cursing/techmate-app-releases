@@ -1,10 +1,10 @@
 {
-  "version": "1.22.4",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.22.4/bundle.zip",
-  "sha256": "5d81f0c0edd3b8d066e30657e8261ec1b089261ad4ca581ab50ed45c506d9e41",
-  "notes": "Ενημέρωση υπαλλήλου: WhatsApp · Viber · SMS · Email και πλαίσιο μετά από αποθήκευση/ακύρωση εργασίας. «📦 Αρχείο» στην κατάσταση της προσφοράς.",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.21.0/TechMate-1.21.0.apk",
-  "minNative": "1.20.0",
-  "apkSize": 11187243,
-  "sig": "piS4eOIKoMH7UhXUCyLTCoiZd3EltlvvLOcwYw0hwXmJNhmJsqyLfVoJmjmY940jErOKTXRz/BS3c6g38XDSTg=="
+  "version": "1.23.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.23.0/bundle.zip",
+  "sha256": "601b3b9d516bd6968b6fcc73de53414b17d48eb6588a57f66f50ed441911e660",
+  "notes": "1.23.0: checklist στις σημειώσεις και στο widget (τσεκάρισμα), προφόρμα με υπογραφή/σφραγίδα, live προφόρμα για υπογραφή από τον πελάτη, φίλτρο Προσυμφωνητικά",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.23.0/TechMate-1.23.0.apk",
+  "minNative": "1.23.0",
+  "apkSize": 11219675,
+  "sig": "X2pErhYUpyDJ4wdeWTd6bwV/4GqDh/WqFn49M/Ps5Uaeo9AdBAG8JiG7QLcqjj6I91NozcSviFsvxtRixQIO8A=="
 }

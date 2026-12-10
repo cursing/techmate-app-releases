@@ -1,10 +1,10 @@
 {
-  "version": "1.22.3",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.22.3/bundle.zip",
-  "sha256": "4171a8d65d05da038b00e810c21aa88cf37288c3576d971fb6459eb899a15417",
-  "notes": "Φωνητικός: σωστή ώρα και υπενθύμιση · Προσχέδια: δεν πηγαίνει στο «Τι χρειάζεται» · Αρχική: φωτογραφίες/τιμολόγια που δεν ανέβηκαν και live που έληξαν · Πελάτες: παλιό υπόλοιπο, έκπτωση, είσπραξη · Live κλείνει στην ολοκλήρωση · Σημειώσεις σκούρες",
+  "version": "1.22.4",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.22.4/bundle.zip",
+  "sha256": "5d81f0c0edd3b8d066e30657e8261ec1b089261ad4ca581ab50ed45c506d9e41",
+  "notes": "Ενημέρωση υπαλλήλου: WhatsApp · Viber · SMS · Email και πλαίσιο μετά από αποθήκευση/ακύρωση εργασίας. «📦 Αρχείο» στην κατάσταση της προσφοράς.",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.21.0/TechMate-1.21.0.apk",
   "minNative": "1.20.0",
   "apkSize": 11187243,
-  "sig": "RvFAkY3bwAH047x8FiU/P2+MKvtV4Qhgk/40OiQoAlGahJ7EYHfCO5TnglFiVsF7USObfWH+Jk2B/Zij5xJJiA=="
+  "sig": "piS4eOIKoMH7UhXUCyLTCoiZd3EltlvvLOcwYw0hwXmJNhmJsqyLfVoJmjmY940jErOKTXRz/BS3c6g38XDSTg=="
 }

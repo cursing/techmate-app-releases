@@ -1,10 +1,10 @@
 {
-  "version": "1.23.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.23.0/bundle.zip",
-  "sha256": "601b3b9d516bd6968b6fcc73de53414b17d48eb6588a57f66f50ed441911e660",
-  "notes": "1.23.0: checklist στις σημειώσεις και στο widget (τσεκάρισμα), προφόρμα με υπογραφή/σφραγίδα, live προφόρμα για υπογραφή από τον πελάτη, φίλτρο Προσυμφωνητικά",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.23.0/TechMate-1.23.0.apk",
-  "minNative": "1.23.0",
-  "apkSize": 11219675,
-  "sig": "X2pErhYUpyDJ4wdeWTd6bwV/4GqDh/WqFn49M/Ps5Uaeo9AdBAG8JiG7QLcqjj6I91NozcSviFsvxtRixQIO8A=="
+  "version": "1.23.1",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.23.1/bundle.zip",
+  "sha256": "5abe6ed6d950e7470376f44497c9e67af0f590114ba5a6a78362a65fbc7db603",
+  "notes": "Σημειώσεις: κουμπιά πάνω από τα κουμπιά του Android, ☑ Checklist και επάνω, το widget δεν δείχνει τις σβησμένες. Προσχέδια: swipe για αλλαγή φωτογραφίας, ⭐ αγαπημένα και κρύψιμο εικονιδίων.",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.23.1/TechMate-1.23.1.apk",
+  "minNative": "1.23.1",
+  "apkSize": 11223203,
+  "sig": "Wnb+DD4sQ0m96Q3G0HyM9cjOLTjxqiZHMk2nojsQgNdKI5XQeLUD+cVGDETbtHGHiq5guckYH83wnOWzWiluKw=="
 }

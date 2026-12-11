@@ -1,10 +1,10 @@
 {
-  "version": "1.23.1",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.23.1/bundle.zip",
-  "sha256": "5abe6ed6d950e7470376f44497c9e67af0f590114ba5a6a78362a65fbc7db603",
-  "notes": "Σημειώσεις: κουμπιά πάνω από τα κουμπιά του Android, ☑ Checklist και επάνω, το widget δεν δείχνει τις σβησμένες. Προσχέδια: swipe για αλλαγή φωτογραφίας, ⭐ αγαπημένα και κρύψιμο εικονιδίων.",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.23.1/TechMate-1.23.1.apk",
-  "minNative": "1.23.1",
-  "apkSize": 11223203,
-  "sig": "Wnb+DD4sQ0m96Q3G0HyM9cjOLTjxqiZHMk2nojsQgNdKI5XQeLUD+cVGDETbtHGHiq5guckYH83wnOWzWiluKw=="
+  "version": "1.24.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.24.0/bundle.zip",
+  "sha256": "56f52248d7eac01c5ddbaf40888bcdac359a2f4d41f250cdac8911371ac26271",
+  "notes": "Νέο APK 1.24.0: 🔆 θέμα «Ήλιος» (και αυτόματα με τον αισθητήρα φωτός), swipe αριστερά-δεξιά αλλάζει καρτέλα, άδεια τοποθεσίας (Starlink), παύση Microsoft To Do, ανάγνωση ετικέτας, διαγραφή υπαλλήλων, Ρυθμίσεις ίδιες με το site.",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.24.0/TechMate-1.24.0.apk",
+  "minNative": "1.24.0",
+  "apkSize": 11248935,
+  "sig": "ZDAfltlcXrxOBwPc+EjW7qrmV7A26Pp6BfT7soaVATpnMcd9U1GliS9vyIHRuOYKtY8FYgK0+ss0gut3gN1a2w=="
 }

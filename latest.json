@@ -1,10 +1,10 @@
 {
-  "version": "1.24.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.24.0/bundle.zip",
-  "sha256": "56f52248d7eac01c5ddbaf40888bcdac359a2f4d41f250cdac8911371ac26271",
-  "notes": "Νέο APK 1.24.0: 🔆 θέμα «Ήλιος» (και αυτόματα με τον αισθητήρα φωτός), swipe αριστερά-δεξιά αλλάζει καρτέλα, άδεια τοποθεσίας (Starlink), παύση Microsoft To Do, ανάγνωση ετικέτας, διαγραφή υπαλλήλων, Ρυθμίσεις ίδιες με το site.",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.24.0/TechMate-1.24.0.apk",
-  "minNative": "1.24.0",
-  "apkSize": 11248935,
-  "sig": "ZDAfltlcXrxOBwPc+EjW7qrmV7A26Pp6BfT7soaVATpnMcd9U1GliS9vyIHRuOYKtY8FYgK0+ss0gut3gN1a2w=="
+  "version": "1.25.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.25.0/bundle.zip",
+  "sha256": "3d512ffa5afbef960a71b97fa4f27aeda15cd4a864141ad81ba0ba220de422e2",
+  "notes": "1.25.0: TechMate AI (νέα φωνή, widget, απαντήσεις), mail από την εφαρμογή, δέμα προσφορών, λίστες, widget ρυθμίσεις, OCR ετικέτας, φωτογραφίες στο κινητό",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.25.0/TechMate-1.25.0.apk",
+  "minNative": "1.25.0",
+  "apkSize": 54146111,
+  "sig": "4bjlt/XXFFLWgTmyedQ27Og1iTxbR34j2Z8q+qZd17L36MymvyQCAJy9rEeH7RKQ4NGJlILAk3l/La5pFFIijA=="
 }

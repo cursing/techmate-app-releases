@@ -1,10 +1,10 @@
 {
-  "version": "1.27.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.27.0/bundle.zip",
-  "sha256": "fb61d00e4b484338b05233f01f6b16c0ddb2989b7fb7014ef42362376451e8cd",
-  "notes": "Λ2+Λ6 16/12",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.27.0/TechMate-1.27.0.apk",
-  "minNative": "1.27.0",
-  "apkSize": 54178695,
-  "sig": "ttOovHGcEKS0wYltszNhw3MdVvu5tapeSrYg6EYd6B9VcY1qfYSaTjmzPzQ2c6DzMzb0u9x6+Y9w1fPxHl1mgg=="
+  "version": "1.28.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.28.0/bundle.zip",
+  "sha256": "d4b6e3dcb3049f7741b219b6d358553aa7286f5adbc4993580865e10ff1f96ab",
+  "notes": "16/12 βράδυ",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.28.0/TechMate-1.28.0.apk",
+  "minNative": "1.28.0",
+  "apkSize": 54183419,
+  "sig": "9heelE9rNrwI2AqwO6JbFIyIMbbGfFrgojezryrxg95dWpf3pm5693QiOTOurzfyUHecpvDU1Jw9hWkqkoK/AQ=="
 }

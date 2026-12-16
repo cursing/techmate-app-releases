@@ -1,10 +1,10 @@
 {
   "version": "1.27.0",
   "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.27.0/bundle.zip",
-  "sha256": "b1812b945a84903fbda797d5ae80b893e50baddf1f0d01eb986e59a6fb76ea5b",
-  "notes": "Νέο APK 1.27.0: η ανάγνωση ετικέτας ρωτά «Τι είναι αυτό;» για κείμενα χωρίς τίτλο, οι δικές σου λίστες συγχρονίζονται με τη λίστα ίδιου ονόματος στο To Do και παίρνουν εικονίδιο, σημειώσεις συνάντησης με τη φωνή στην καρτέλα πελάτη.",
+  "sha256": "fb61d00e4b484338b05233f01f6b16c0ddb2989b7fb7014ef42362376451e8cd",
+  "notes": "Λ2+Λ6 16/12",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.27.0/TechMate-1.27.0.apk",
   "minNative": "1.27.0",
-  "apkSize": 54152699,
-  "sig": "ywk/qJoULMrQSSX4URnuaVR8g97DZNSTVgisygGabUgIyptEirLzGr2ayHU0ziIj3mSE0WOox6tyBQ8ZB3WKHw=="
+  "apkSize": 54178695,
+  "sig": "ttOovHGcEKS0wYltszNhw3MdVvu5tapeSrYg6EYd6B9VcY1qfYSaTjmzPzQ2c6DzMzb0u9x6+Y9w1fPxHl1mgg=="
 }

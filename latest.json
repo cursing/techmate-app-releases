@@ -1,10 +1,10 @@
 {
-  "version": "1.26.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.26.0/bundle.zip",
-  "sha256": "19d313f3318a106e6d11f1c6d0cdee3d22662c89c383f137895099e4b98c3313",
-  "notes": "Ώρα ειδοποίησης (συγκεκριμένη ώρα), chips σε 2 γραμμές, πληκτρολόγιο, φωνητικές υπενθυμίσεις, διόρθωση αποθήκευσης",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.26.0/TechMate-1.26.0.apk",
-  "minNative": "1.26.0",
-  "apkSize": 54148831,
-  "sig": "cIyfayp0DyjmS6QzIZ6QOrXc1gK8/gahu+aJ/129ncfa7ZUHBbHKzpPykQwaPy2SHlnUF2snli66m8fPn9knmA=="
+  "version": "1.27.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.27.0/bundle.zip",
+  "sha256": "b1812b945a84903fbda797d5ae80b893e50baddf1f0d01eb986e59a6fb76ea5b",
+  "notes": "Νέο APK 1.27.0: η ανάγνωση ετικέτας ρωτά «Τι είναι αυτό;» για κείμενα χωρίς τίτλο, οι δικές σου λίστες συγχρονίζονται με τη λίστα ίδιου ονόματος στο To Do και παίρνουν εικονίδιο, σημειώσεις συνάντησης με τη φωνή στην καρτέλα πελάτη.",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.27.0/TechMate-1.27.0.apk",
+  "minNative": "1.27.0",
+  "apkSize": 54152699,
+  "sig": "ywk/qJoULMrQSSX4URnuaVR8g97DZNSTVgisygGabUgIyptEirLzGr2ayHU0ziIj3mSE0WOox6tyBQ8ZB3WKHw=="
 }

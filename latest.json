@@ -1,10 +1,10 @@
 {
-  "version": "1.29.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.29.0/bundle.zip",
-  "sha256": "8d93a58047407c537c7e3933d2f38f72e6fab24d2a8a8f414585b667e3d4c061",
-  "notes": "17/12: προσχέδια, κουμπιά Προσφορών, widget σημειώσεων, ληγμένα ραντεβού, φωνητικός βοηθός, κουμπιά widget, μεταφορά ραντεβού + 🔔",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.29.0/TechMate-1.29.0.apk",
-  "minNative": "1.29.0",
-  "apkSize": 54210626,
-  "sig": "D0scVQxT5LorpQiYJe07j6F03mKNQxG7sVEr/y3MMBQx5n0PzTpzKv1+NWiLDSVdlnmT/m8AG86l43f0KYptOA=="
+  "version": "1.30.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.30.0/bundle.zip",
+  "sha256": "080a6caa7fa414ec03146142b0148ad4b091e6da105fb7afa5bca3f5730ba61d",
+  "notes": "17/12 βράδυ: Πληρώθηκε;, email από τον AI βοηθό, «OK» στον φωνητικό, πρωινή υπενθύμιση, κουμπιά σε όλα τα widget, εικονίδιο βοηθού, προσχέδια 2 σειρές + σύρσιμο",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.30.0/TechMate-1.30.0.apk",
+  "minNative": "1.30.0",
+  "apkSize": 54220251,
+  "sig": "i3EFq1Cp9HhsXULj8jwE2vopmrlNNEtQR29zuTYW8NwrSfPzgp8/WY327fTFMCJIxcxgvED4qhuyTmuX4GMFLw=="
 }

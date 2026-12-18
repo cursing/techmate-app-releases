@@ -1,10 +1,10 @@
 {
-  "version": "1.30.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.30.0/bundle.zip",
-  "sha256": "080a6caa7fa414ec03146142b0148ad4b091e6da105fb7afa5bca3f5730ba61d",
-  "notes": "17/12 βράδυ: Πληρώθηκε;, email από τον AI βοηθό, «OK» στον φωνητικό, πρωινή υπενθύμιση, κουμπιά σε όλα τα widget, εικονίδιο βοηθού, προσχέδια 2 σειρές + σύρσιμο",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.30.0/TechMate-1.30.0.apk",
-  "minNative": "1.30.0",
-  "apkSize": 54220251,
-  "sig": "i3EFq1Cp9HhsXULj8jwE2vopmrlNNEtQR29zuTYW8NwrSfPzgp8/WY327fTFMCJIxcxgvED4qhuyTmuX4GMFLw=="
+  "version": "1.31.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.31.0/bundle.zip",
+  "sha256": "1c80b962daeb47d911359910de8f84d39546674e49d2876ed992e3e196d0abe0",
+  "notes": "18/12: φωνητικό widget χωρίς κόψιμο στις παύσεις, Email (Gmail) μέσα στην εφαρμογή, προσχέδια: έξτρα σημείου κλειστά + αρχειοθέτηση με αυτόματη διαγραφή",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.31.0/TechMate-1.31.0.apk",
+  "minNative": "1.31.0",
+  "apkSize": 54225131,
+  "sig": "IhG3Dnn70aOmU+s7cPi8M5iWrFphWp72kdlZ3aBoaO322Fu/InS1wHudT/XOClT5v7pU1EhSHgqYl55V4AhsMA=="
 }

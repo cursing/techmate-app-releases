@@ -1,10 +1,10 @@
 {
-  "version": "1.31.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.31.0/bundle.zip",
-  "sha256": "1c80b962daeb47d911359910de8f84d39546674e49d2876ed992e3e196d0abe0",
-  "notes": "18/12: φωνητικό widget χωρίς κόψιμο στις παύσεις, Email (Gmail) μέσα στην εφαρμογή, προσχέδια: έξτρα σημείου κλειστά + αρχειοθέτηση με αυτόματη διαγραφή",
+  "version": "1.32.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.32.0/bundle.zip",
+  "sha256": "9b8ab50f6ff6365df611a5e2662b49b286e16edf7d20ae9fded90d6421f9bd72",
+  "notes": "19/12: Επικοινωνία στο Μενού (Email + Φόρμες & μηνύματα), φωνητικός βοηθός: ειδοποίηση και σε διόρθωση + πιο σύντομη ανάγνωση, προσχέδια συγχρονισμένα",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.31.0/TechMate-1.31.0.apk",
   "minNative": "1.31.0",
   "apkSize": 54225131,
-  "sig": "IhG3Dnn70aOmU+s7cPi8M5iWrFphWp72kdlZ3aBoaO322Fu/InS1wHudT/XOClT5v7pU1EhSHgqYl55V4AhsMA=="
+  "sig": "Rftq+vnjgNLXsJWtnNUv+Ex/OtCLosgEYAuWfdFX2eWE6mbzAMzf50c/e633oF4OBINySAJtxXd3Vd11NsMHOA=="
 }

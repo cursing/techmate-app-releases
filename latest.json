@@ -1,10 +1,10 @@
 {
-  "version": "1.32.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.32.0/bundle.zip",
-  "sha256": "9b8ab50f6ff6365df611a5e2662b49b286e16edf7d20ae9fded90d6421f9bd72",
-  "notes": "19/12: Επικοινωνία στο Μενού (Email + Φόρμες & μηνύματα), φωνητικός βοηθός: ειδοποίηση και σε διόρθωση + πιο σύντομη ανάγνωση, προσχέδια συγχρονισμένα",
+  "version": "1.33.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.33.0/bundle.zip",
+  "sha256": "5bafcb3aac83d877a529a14ee16b24384fae1c606e24b7f282fcddb9a3dba413",
+  "notes": "19/12: φωνητικός βοηθός — «διόρθωση» με παύση πλέον ακούει τη συνέχεια, υπενθύμιση «σε 10 λεπτά / σε 1 ώρα από τώρα», «σήμερα στις 8»",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.31.0/TechMate-1.31.0.apk",
   "minNative": "1.31.0",
   "apkSize": 54225131,
-  "sig": "Rftq+vnjgNLXsJWtnNUv+Ex/OtCLosgEYAuWfdFX2eWE6mbzAMzf50c/e633oF4OBINySAJtxXd3Vd11NsMHOA=="
+  "sig": "lWW7zj2U7/ng0PVfQKFkfQp2ZGo0JG0lhyaSbUw+nMv2TW2c7mTsF1i5yKc0EXzcLysRJpvHnB35LhN/HlRESg=="
 }

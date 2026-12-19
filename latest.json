@@ -1,10 +1,10 @@
 {
-  "version": "1.33.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.33.0/bundle.zip",
-  "sha256": "5bafcb3aac83d877a529a14ee16b24384fae1c606e24b7f282fcddb9a3dba413",
-  "notes": "19/12: φωνητικός βοηθός — «διόρθωση» με παύση πλέον ακούει τη συνέχεια, υπενθύμιση «σε 10 λεπτά / σε 1 ώρα από τώρα», «σήμερα στις 8»",
+  "version": "1.33.1",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.33.1/bundle.zip",
+  "sha256": "5db6c7bfb9f6750eb691374bc0530ca0e538203fc486bc3fcb7fe305af9c643f",
+  "notes": "19/12: φωνητικός βοηθός — νέα υπενθύμιση σε διόρθωση αντικαθιστά την προηγούμενη, μικρόφωνο κλείνει γρηγορότερα",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.31.0/TechMate-1.31.0.apk",
   "minNative": "1.31.0",
   "apkSize": 54225131,
-  "sig": "lWW7zj2U7/ng0PVfQKFkfQp2ZGo0JG0lhyaSbUw+nMv2TW2c7mTsF1i5yKc0EXzcLysRJpvHnB35LhN/HlRESg=="
+  "sig": "yNe2kDPFWlhXBRvBkKCH7hHcuFpyyXpxjb/x2axoep/sF4Mq4qsoG3X7fyhM4lzKgWg4MetBU5zuQrmQxHm5Lg=="
 }

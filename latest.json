@@ -1,10 +1,10 @@
 {
-  "version": "1.34.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.34.0/bundle.zip",
-  "sha256": "2e8d5e88ccad0725c27dacffc17694cb3eb86fa204bd00317ceb28ada7722d70",
-  "notes": "Συμπαγή Προσχέδια κινητό (Στοιχεία πάνω δεξιά, κουμπιά 1 σειρά + Όλα, γκρι μπάρα 2 σειρών) · Αποθήκη Νέο αντικείμενο: τα πεδία κρατούν το πληκτρολόγιο",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.31.0/TechMate-1.31.0.apk",
-  "minNative": "1.31.0",
-  "apkSize": 54225131,
-  "sig": "JzncMXd+NbpMIUP3ltahkZOj7i+sIn0glDnSsF6Jgomcs0cFRa6XyT+7E92j0BhgN8Msv6sZNe5FJwIDNA+JYA=="
+  "version": "1.35.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.35.0/bundle.zip",
+  "sha256": "a2bb608e569841b696ffc196562fd478f210fa7d8c24f553e8e32ef72f964874",
+  "notes": "Ρυθμίσεις σε κατηγορίες · ήχοι «Γυαλί» · νέες ειδοποιήσεις (χρώματα, ήσυχες ώρες, «Περνάει το Μην ενοχλείτε» ανά ραντεβού) · κουμπί φωτεινό/σκούρο · πιο γρήγορο άνοιγμα",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.35.0/TechMate-1.35.0.apk",
+  "minNative": "1.35.0",
+  "apkSize": 54279676,
+  "sig": "oM+zJm2jIHzMbtJGc+oSRZG5CNT+akh8a8UQ1VhAZYU1Kwe/kejPluAliLK75t+r8Hasc2xVNVUxZKVpPgG9qw=="
 }

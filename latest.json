@@ -1,10 +1,10 @@
 {
-  "version": "1.33.1",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.33.1/bundle.zip",
-  "sha256": "5db6c7bfb9f6750eb691374bc0530ca0e538203fc486bc3fcb7fe305af9c643f",
-  "notes": "19/12: φωνητικός βοηθός — νέα υπενθύμιση σε διόρθωση αντικαθιστά την προηγούμενη, μικρόφωνο κλείνει γρηγορότερα",
+  "version": "1.34.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.34.0/bundle.zip",
+  "sha256": "2e8d5e88ccad0725c27dacffc17694cb3eb86fa204bd00317ceb28ada7722d70",
+  "notes": "Συμπαγή Προσχέδια κινητό (Στοιχεία πάνω δεξιά, κουμπιά 1 σειρά + Όλα, γκρι μπάρα 2 σειρών) · Αποθήκη Νέο αντικείμενο: τα πεδία κρατούν το πληκτρολόγιο",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.31.0/TechMate-1.31.0.apk",
   "minNative": "1.31.0",
   "apkSize": 54225131,
-  "sig": "yNe2kDPFWlhXBRvBkKCH7hHcuFpyyXpxjb/x2axoep/sF4Mq4qsoG3X7fyhM4lzKgWg4MetBU5zuQrmQxHm5Lg=="
+  "sig": "JzncMXd+NbpMIUP3ltahkZOj7i+sIn0glDnSsF6Jgomcs0cFRa6XyT+7E92j0BhgN8Msv6sZNe5FJwIDNA+JYA=="
 }

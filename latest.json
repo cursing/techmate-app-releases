@@ -1,10 +1,10 @@
 {
-  "version": "1.38.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.38.0/bundle.zip",
-  "sha256": "8c71df122e2d8b45316c502ab609632bf8509409da125011fc49082a8cf038c0",
-  "notes": "Νέο εικονίδιο και TechMate AI, κοινοποίηση προς την εφαρμογή, αίτημα→ραντεβού, πρότυπα προσφορών, προσφορά με φωνή, animation, πιο γρήγορη εκκίνηση",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.38.0/TechMate-1.38.0.apk",
-  "minNative": "1.38.0",
-  "apkSize": 54353151,
-  "sig": "PAWcy12vBp0Xu4NrySMwCZDU23+7RYk5pfSK0cUS7SZPM4j4rkNgWM+rlQxoNasH2Te2h7cfhov53bN87yIVrg=="
+  "version": "1.38.1",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.38.1/bundle.zip",
+  "sha256": "6e45ce0192bd2b47b90ddbcf0ee87d4cdf627ae0719a8c6ead97850ae4637c50",
+  "notes": "Γκρι widget TechMate AI, νέα οθόνη φωνής, animation σε widget και ημερολόγιο, widget «Σήμερα», αναφορά εγκατάστασης PDF",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.38.1/TechMate-1.38.1.apk",
+  "minNative": "1.38.1",
+  "apkSize": 54365422,
+  "sig": "Oo1BLYZAryCnhlDUPRVEJaRMD53eEBYp5CkinrLq+oFBYpKFQCpw+9vJgJGeaQMV49b32L58DfCkycMYIqV3ZA=="
 }

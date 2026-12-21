@@ -1,10 +1,10 @@
 {
-  "version": "1.37.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.37.0/bundle.zip",
-  "sha256": "4e4d40eb3f7beaf7a4957a470c0ae1f8dacb242917c4c52e8be02d92e5b232a0",
-  "notes": "Ήχοι «Γυαλί» και στα widget · Επισκέψεις ιστοσελίδας · WhatsApp/Viber & αξιολογήσεις στις ρυθμίσεις ιστοσελίδας · σωστοί χρόνοι εκκίνησης",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.37.0/TechMate-1.37.0.apk",
-  "minNative": "1.37.0",
-  "apkSize": 54359747,
-  "sig": "/pHXTOxTXsy59JLbmowOn7FnyF4zjGNSOH9e7ua0DbAj6KtAft0SJMhw8ZrgytuEO9wkIXTftn/Ggc6ZDPmUaQ=="
+  "version": "1.38.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.38.0/bundle.zip",
+  "sha256": "8c71df122e2d8b45316c502ab609632bf8509409da125011fc49082a8cf038c0",
+  "notes": "Νέο εικονίδιο και TechMate AI, κοινοποίηση προς την εφαρμογή, αίτημα→ραντεβού, πρότυπα προσφορών, προσφορά με φωνή, animation, πιο γρήγορη εκκίνηση",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.38.0/TechMate-1.38.0.apk",
+  "minNative": "1.38.0",
+  "apkSize": 54353151,
+  "sig": "PAWcy12vBp0Xu4NrySMwCZDU23+7RYk5pfSK0cUS7SZPM4j4rkNgWM+rlQxoNasH2Te2h7cfhov53bN87yIVrg=="
 }

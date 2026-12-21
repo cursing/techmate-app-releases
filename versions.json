@@ -3,6 +3,12 @@
  "note": "Κρατάμε τις νεότερες εκδόσεις. Οι παλιότερες διαγράφονται σε κάθε δημοσίευση.",
  "versions": [
   {
+   "version": "1.36.0",
+   "dir": "v1.36.0",
+   "bundle": true,
+   "apk": "TechMate-1.36.0.apk"
+  },
+  {
    "version": "1.35.0",
    "dir": "v1.35.0",
    "bundle": true,
@@ -85,12 +91,6 @@
    "dir": "v1.23.1",
    "bundle": true,
    "apk": "TechMate-1.23.1.apk"
-  },
-  {
-   "version": "1.23.0",
-   "dir": "v1.23.0",
-   "bundle": true,
-   "apk": "TechMate-1.23.0.apk"
   }
  ]
 }

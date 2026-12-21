@@ -1,10 +1,10 @@
 {
-  "version": "1.35.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.35.0/bundle.zip",
-  "sha256": "a2bb608e569841b696ffc196562fd478f210fa7d8c24f553e8e32ef72f964874",
-  "notes": "Ρυθμίσεις σε κατηγορίες · ήχοι «Γυαλί» · νέες ειδοποιήσεις (χρώματα, ήσυχες ώρες, «Περνάει το Μην ενοχλείτε» ανά ραντεβού) · κουμπί φωτεινό/σκούρο · πιο γρήγορο άνοιγμα",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.35.0/TechMate-1.35.0.apk",
-  "minNative": "1.35.0",
-  "apkSize": 54279676,
-  "sig": "oM+zJm2jIHzMbtJGc+oSRZG5CNT+akh8a8UQ1VhAZYU1Kwe/kejPluAliLK75t+r8Hasc2xVNVUxZKVpPgG9qw=="
+  "version": "1.36.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.36.0/bundle.zip",
+  "sha256": "fe7af86437e6f364cbce5cc705420a1b3808cca8b66aa205fb03f5988d4feed0",
+  "notes": "Νέο εικονίδιο · «Απάντησα» από την ειδοποίηση · γρηγορότερη εκκίνηση · «Μοντέρνο» θέμα · «Σύστημα» με χρόνους και ενημερώσεις · Ρυθμίσεις ανοίγουν πάντα στη λίστα · αλλαγή καρτέλας χωρίς ήχο",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.36.0/TechMate-1.36.0.apk",
+  "minNative": "1.36.0",
+  "apkSize": 54357343,
+  "sig": "/YE1+ewnz8odezzvVJ6EUrJkxuLzaAtkIhx6iX0qA4MZIp2VXgiMaXkBXQchbiq49o402NXcfM7f3Ay0JVIyRQ=="
 }

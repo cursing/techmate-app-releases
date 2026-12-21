@@ -1,10 +1,10 @@
 {
-  "version": "1.36.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.36.0/bundle.zip",
-  "sha256": "fe7af86437e6f364cbce5cc705420a1b3808cca8b66aa205fb03f5988d4feed0",
-  "notes": "Νέο εικονίδιο · «Απάντησα» από την ειδοποίηση · γρηγορότερη εκκίνηση · «Μοντέρνο» θέμα · «Σύστημα» με χρόνους και ενημερώσεις · Ρυθμίσεις ανοίγουν πάντα στη λίστα · αλλαγή καρτέλας χωρίς ήχο",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.36.0/TechMate-1.36.0.apk",
-  "minNative": "1.36.0",
-  "apkSize": 54357343,
-  "sig": "/YE1+ewnz8odezzvVJ6EUrJkxuLzaAtkIhx6iX0qA4MZIp2VXgiMaXkBXQchbiq49o402NXcfM7f3Ay0JVIyRQ=="
+  "version": "1.37.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.37.0/bundle.zip",
+  "sha256": "4e4d40eb3f7beaf7a4957a470c0ae1f8dacb242917c4c52e8be02d92e5b232a0",
+  "notes": "Ήχοι «Γυαλί» και στα widget · Επισκέψεις ιστοσελίδας · WhatsApp/Viber & αξιολογήσεις στις ρυθμίσεις ιστοσελίδας · σωστοί χρόνοι εκκίνησης",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.37.0/TechMate-1.37.0.apk",
+  "minNative": "1.37.0",
+  "apkSize": 54359747,
+  "sig": "/pHXTOxTXsy59JLbmowOn7FnyF4zjGNSOH9e7ua0DbAj6KtAft0SJMhw8ZrgytuEO9wkIXTftn/Ggc6ZDPmUaQ=="
 }

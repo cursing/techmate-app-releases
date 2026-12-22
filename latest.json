@@ -1,10 +1,10 @@
 {
-  "version": "1.38.1",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.38.1/bundle.zip",
-  "sha256": "6e45ce0192bd2b47b90ddbcf0ee87d4cdf627ae0719a8c6ead97850ae4637c50",
-  "notes": "Γκρι widget TechMate AI, νέα οθόνη φωνής, animation σε widget και ημερολόγιο, widget «Σήμερα», αναφορά εγκατάστασης PDF",
+  "version": "1.39.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.39.0/bundle.zip",
+  "sha256": "6c8b9724380df5706a986e8b3328ac11b243766070507be88e710205b94e387b",
+  "notes": "🔎 Προμηθευτές: αναζήτηση τιμών και αποθέματος για τη Λίστα παραγγελίας",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.38.1/TechMate-1.38.1.apk",
   "minNative": "1.38.1",
   "apkSize": 54365422,
-  "sig": "Oo1BLYZAryCnhlDUPRVEJaRMD53eEBYp5CkinrLq+oFBYpKFQCpw+9vJgJGeaQMV49b32L58DfCkycMYIqV3ZA=="
+  "sig": "WtPX/TSqRH8nwMgy56qiW/1+H2Kzh2GRCdCGhaywiMcrtu1BOzAP63pkF49tkuC63loh71Xr/BeteWsFeqze3Q=="
 }

@@ -1,10 +1,10 @@
 {
-  "version": "1.39.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.39.0/bundle.zip",
-  "sha256": "6c8b9724380df5706a986e8b3328ac11b243766070507be88e710205b94e387b",
-  "notes": "🔎 Προμηθευτές: αναζήτηση τιμών και αποθέματος για τη Λίστα παραγγελίας",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.38.1/TechMate-1.38.1.apk",
-  "minNative": "1.38.1",
-  "apkSize": 54365422,
-  "sig": "WtPX/TSqRH8nwMgy56qiW/1+H2Kzh2GRCdCGhaywiMcrtu1BOzAP63pkF49tkuC63loh71Xr/BeteWsFeqze3Q=="
+  "version": "1.40.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.40.0/bundle.zip",
+  "sha256": "a792cc5537fdf95e494362b55d72de277dfb878a6d854291457a9fc9a987df81",
+  "notes": "1.40.0: TechMate AI πιο έξυπνος (αλλαγή ραντεβού, χρήματα, σημειώσεις, αιτήματα πελατών, ημερομηνίες, άμεσες απαντήσεις), Προμηθευτές στο μενού, κάρτα ημέρας με επεξεργασία, σημείωση που μεγαλώνει, κουμπιά widget, σήμα στις ειδοποιήσεις, αναφορά κατευθείαν στην Περιοχή πελάτη",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.40.0/TechMate-1.40.0.apk",
+  "minNative": "1.40.0",
+  "apkSize": 54407335,
+  "sig": "rijTyUanmi6XgmFyroXIeID3O9tVI3c+WMfdsAuXyEF4Kr1g9ITMGVyANESdTXdtLv45T8fnBhnmov3gg5D3IQ=="
 }

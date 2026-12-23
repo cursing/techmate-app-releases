@@ -1,10 +1,10 @@
 {
-  "version": "1.43.1",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.1/bundle.zip",
-  "sha256": "3ce10a097e20b8d6af779114c98f3b10b6b75ebd9c5586962601cad2fe08379d",
-  "notes": "1.43.1: Καρτέλα συνεργάτη: το ΦΠΑ που κρατάει ο συνεργάτης βγαίνει από τα Λογιστικά, μήνυμα όταν δηλώνει κίνηση, πληρωμές ανά πελάτη ή ανά τιμολόγιο, αριθμός παραγγελίας.",
+  "version": "1.43.2",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.2/bundle.zip",
+  "sha256": "b83820075bfabcceb4a6ee9ab8aa521c65c3394e3f26e6964d87842dda075858",
+  "notes": "Ιστορικά: επαναφορά και οριστική διαγραφή παντού, κοινά Διαγραμμένα",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.0/TechMate-1.43.0.apk",
   "minNative": "1.43.0",
   "apkSize": 54605044,
-  "sig": "BbrZ8lBgic7Zi4VRMjtycFd9lghXUYFvDKJO5CTnfOpvosD2Ljjuxc3pM00g7cPyQTZZZlIvuTYX01OM5FgVWg=="
+  "sig": "1a6tmFuXpEiYoRnQVWVk0EJYXRxtsfPdMBPI8iwDF9SnA3oznVAdiyaFAWuzAaEHJSx2inMsJ5Abg3McI1ut4g=="
 }

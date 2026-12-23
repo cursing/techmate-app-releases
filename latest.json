@@ -1,10 +1,10 @@
 {
-  "version": "1.42.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.42.0/bundle.zip",
-  "sha256": "83a6d13f7613a990e009c2004670fae0f5b798f755a450b9f57d144a8e5a5c0c",
-  "notes": "1.42.0: Θέματα «Ωκεανός» και «Κύκλωμα» με δικά σου χρώματα, widget και ειδοποιήσεις στο θέμα, επιλογές ⋯ στο «Χρειάζονται ενέργεια» (Έγινε, Σίγαση, Αναβολή, Απόρριψη)",
+  "version": "1.42.1",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.42.1/bundle.zip",
+  "sha256": "67f8687a465a830a4b8b57b18d022798f1bddb168821182adf72b53d66b32954",
+  "notes": "1.42.1: Προσχέδια με έτοιμο κείμενο δίπλα στα εικονίδια (καλώδια με ένα πάτημα). Ο ηλεκτρολόγος δεν βλέπει πια λίστα εξοπλισμού.",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.42.0/TechMate-1.42.0.apk",
   "minNative": "1.42.0",
   "apkSize": 54459954,
-  "sig": "ROlK4R1Mjx1+M4YjlBY8F8CXRXnwsRgY/aJ/Q3RNtZgutiwzSyjiXuOGr4E1m3LbDEm98Wnmx7zF7f7irG6ybA=="
+  "sig": "dpeVecuhuEP17qvN7LnCugBsPdJZyy+gpxpqO1mQUeNnqAlcYYaRLpgFUZoUicMNHHNidCsIaOxk3kp0zf4GQw=="
 }

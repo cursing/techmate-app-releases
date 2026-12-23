@@ -1,10 +1,10 @@
 {
-  "version": "1.43.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.0/bundle.zip",
-  "sha256": "8cc8bbd4912f6817e7e97ac22f82259ba0a8d5a8877bd9926a29b9e296dba3c7",
-  "notes": "1.43.0: Στρογγυλό στυλ σε ειδοποιήσεις, widget και εφαρμογή, με τα σωστά κουμπιά σε κάθε ειδοποίηση. Χρειάζεται εγκατάσταση νέου APK. Το παλιό στυλ μένει στο Μενού → Εμφάνιση.",
+  "version": "1.43.1",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.1/bundle.zip",
+  "sha256": "3ce10a097e20b8d6af779114c98f3b10b6b75ebd9c5586962601cad2fe08379d",
+  "notes": "1.43.1: Καρτέλα συνεργάτη: το ΦΠΑ που κρατάει ο συνεργάτης βγαίνει από τα Λογιστικά, μήνυμα όταν δηλώνει κίνηση, πληρωμές ανά πελάτη ή ανά τιμολόγιο, αριθμός παραγγελίας.",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.0/TechMate-1.43.0.apk",
   "minNative": "1.43.0",
   "apkSize": 54605044,
-  "sig": "vk/vFvlQZ6ZbOkpR6l1tXMHQrR0HKeumlOvaFZ77HDPXL1b7kfSHOmfaPso5bnAd37evk/Gg5B7YHLkELvhXAQ=="
+  "sig": "BbrZ8lBgic7Zi4VRMjtycFd9lghXUYFvDKJO5CTnfOpvosD2Ljjuxc3pM00g7cPyQTZZZlIvuTYX01OM5FgVWg=="
 }

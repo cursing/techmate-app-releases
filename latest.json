@@ -1,10 +1,10 @@
 {
-  "version": "1.43.2",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.2/bundle.zip",
-  "sha256": "b83820075bfabcceb4a6ee9ab8aa521c65c3394e3f26e6964d87842dda075858",
-  "notes": "Ιστορικά: επαναφορά και οριστική διαγραφή παντού, κοινά Διαγραμμένα",
+  "version": "1.43.3",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.3/bundle.zip",
+  "sha256": "ac180e5920010dc16b75c174f03382519199354504c2b9dfb9df6df51b0640ee",
+  "notes": "1.43.3: Δίκτυα πελατών. Βλέπεις ποιος έχει βλάβη και από πότε, με Κλήση, Ραντεβού, Μήνυμα και Σίγαση. Οι βλάβες μπαίνουν και στο ⚡.",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.0/TechMate-1.43.0.apk",
   "minNative": "1.43.0",
   "apkSize": 54605044,
-  "sig": "1a6tmFuXpEiYoRnQVWVk0EJYXRxtsfPdMBPI8iwDF9SnA3oznVAdiyaFAWuzAaEHJSx2inMsJ5Abg3McI1ut4g=="
+  "sig": "6o09XGSeXMfRvOgCTUVhOP95rn+0e/Rfhw10Hfcpm4WDROCQrL9U0iskmf/Nlm5QBNBlflzG8b0t3Y5U3L5HNg=="
 }

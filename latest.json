@@ -1,10 +1,10 @@
 {
-  "version": "1.42.1",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.42.1/bundle.zip",
-  "sha256": "67f8687a465a830a4b8b57b18d022798f1bddb168821182adf72b53d66b32954",
-  "notes": "1.42.1: Προσχέδια με έτοιμο κείμενο δίπλα στα εικονίδια (καλώδια με ένα πάτημα). Ο ηλεκτρολόγος δεν βλέπει πια λίστα εξοπλισμού.",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.42.0/TechMate-1.42.0.apk",
-  "minNative": "1.42.0",
-  "apkSize": 54459954,
-  "sig": "dpeVecuhuEP17qvN7LnCugBsPdJZyy+gpxpqO1mQUeNnqAlcYYaRLpgFUZoUicMNHHNidCsIaOxk3kp0zf4GQw=="
+  "version": "1.43.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.0/bundle.zip",
+  "sha256": "8cc8bbd4912f6817e7e97ac22f82259ba0a8d5a8877bd9926a29b9e296dba3c7",
+  "notes": "1.43.0: Στρογγυλό στυλ σε ειδοποιήσεις, widget και εφαρμογή, με τα σωστά κουμπιά σε κάθε ειδοποίηση. Χρειάζεται εγκατάσταση νέου APK. Το παλιό στυλ μένει στο Μενού → Εμφάνιση.",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.0/TechMate-1.43.0.apk",
+  "minNative": "1.43.0",
+  "apkSize": 54605044,
+  "sig": "vk/vFvlQZ6ZbOkpR6l1tXMHQrR0HKeumlOvaFZ77HDPXL1b7kfSHOmfaPso5bnAd37evk/Gg5B7YHLkELvhXAQ=="
 }

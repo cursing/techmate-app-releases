@@ -1,10 +1,10 @@
 {
-  "version": "1.41.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.41.0/bundle.zip",
-  "sha256": "34ac3147fa6b4cfd49ce166a0b531acb95c83ceee96448bc7add24b0a77e29bc",
-  "notes": "1.41.0: Προμηθευτές — συνδέεσαι στο site του προμηθευτή μέσα από την εφαρμογή, συγκρίνεις τιμές και τα είδη μπαίνουν στο καλάθι. Την παραγγελία την ολοκληρώνεις εσύ.",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.41.0/TechMate-1.41.0.apk",
-  "minNative": "1.41.0",
-  "apkSize": 54434607,
-  "sig": "0rE0PV9pfd0gpAhZcyhCHi4Ydrb2H8Nx1wi45swRiCPAF0n0rgxgLk9dk6eAFcSrT0X9xCcZufygFEdrDoF3Mg=="
+  "version": "1.42.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.42.0/bundle.zip",
+  "sha256": "83a6d13f7613a990e009c2004670fae0f5b798f755a450b9f57d144a8e5a5c0c",
+  "notes": "1.42.0: Θέματα «Ωκεανός» και «Κύκλωμα» με δικά σου χρώματα, widget και ειδοποιήσεις στο θέμα, επιλογές ⋯ στο «Χρειάζονται ενέργεια» (Έγινε, Σίγαση, Αναβολή, Απόρριψη)",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.42.0/TechMate-1.42.0.apk",
+  "minNative": "1.42.0",
+  "apkSize": 54459954,
+  "sig": "ROlK4R1Mjx1+M4YjlBY8F8CXRXnwsRgY/aJ/Q3RNtZgutiwzSyjiXuOGr4E1m3LbDEm98Wnmx7zF7f7irG6ybA=="
 }

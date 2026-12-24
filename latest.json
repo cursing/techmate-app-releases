@@ -1,10 +1,10 @@
 {
-  "version": "1.43.6",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.6/bundle.zip",
-  "sha256": "bda3af33677c313876c7ce389029e3eb0d924720d419a7b9d3fee572d6b1eda1",
-  "notes": "Μηχανήματα στον χώρο: βάζεις WiFi, router και κάμερες πάνω στο σπίτι, το ξενοδοχείο ή το κατάστημα του πελάτη. Ερώτηση πριν από κάθε κατέβασμα και ανέβασμα. Μικρότερος καιρός.",
+  "version": "1.43.7",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.7/bundle.zip",
+  "sha256": "e5de8e4042741d0b2501e0c465a096204e15bbf938638a8246431ac1ea5663e5",
+  "notes": "Μηνύματα που περιμένουν απάντηση, θέματα Δίκτυο και Κυψέλη, χρωματιστή κάτω μπάρα, όλα τα κουμπιά πίσω δουλεύουν",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.0/TechMate-1.43.0.apk",
   "minNative": "1.43.0",
   "apkSize": 54605044,
-  "sig": "ZZPeZnm1Woa4L55fD3cuFe6nA0yLMCsngnT3wipkKfQc3gNWF55V9OndRS2LozpW+S0zUyZmbnff5f6qFxKJ7g=="
+  "sig": "9VXhBv8j5XiFRZo57f8PFpYhXI/O+x3e+dmMRNLFZLCZaUV8tvdJ+yEhqLnsBNjR1AMi1xnP8Rajf0mVIvp/MQ=="
 }

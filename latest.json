@@ -1,10 +1,10 @@
 {
-  "version": "1.43.4",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.4/bundle.zip",
-  "sha256": "23840db37bf62f31bcfda2dd82121db8c50e67f7cba63c9f1132c732fea4d947",
-  "notes": "1.43.4: Στα Δίκτυα διαλέγεις οποιονδήποτε πελάτη, με αναζήτηση.",
+  "version": "1.43.5",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.5/bundle.zip",
+  "sha256": "14a8ca25401c4f63b10a58b34a04a5ea2e958359ad85533e922fd788879d0ef5",
+  "notes": "Νέος καιρός για εσένα και τους υπαλλήλους, χρωματιστά εικονίδια σε μενού και ρυθμίσεις, πιο ομαλό άνοιγμα.",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.0/TechMate-1.43.0.apk",
   "minNative": "1.43.0",
   "apkSize": 54605044,
-  "sig": "1zaCPJ8+BdnDd6i8AVtbL2ZKaFZVcTiZu3aob9LdvJEnuExc47wvScjMhl/3nGSRppA+j3E4af5kgxYW7m0XJg=="
+  "sig": "uTsUER2ir5rgXLB4InaUmlZYNUZf6E4X3nmq6BjwzlxyoxcBo+Cn39eRaJzSZyHQygSIZbwF/zEDHegbe8XTaQ=="
 }

@@ -1,10 +1,10 @@
 {
-  "version": "1.43.5",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.5/bundle.zip",
-  "sha256": "14a8ca25401c4f63b10a58b34a04a5ea2e958359ad85533e922fd788879d0ef5",
-  "notes": "Νέος καιρός για εσένα και τους υπαλλήλους, χρωματιστά εικονίδια σε μενού και ρυθμίσεις, πιο ομαλό άνοιγμα.",
+  "version": "1.43.6",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.6/bundle.zip",
+  "sha256": "bda3af33677c313876c7ce389029e3eb0d924720d419a7b9d3fee572d6b1eda1",
+  "notes": "Μηχανήματα στον χώρο: βάζεις WiFi, router και κάμερες πάνω στο σπίτι, το ξενοδοχείο ή το κατάστημα του πελάτη. Ερώτηση πριν από κάθε κατέβασμα και ανέβασμα. Μικρότερος καιρός.",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.0/TechMate-1.43.0.apk",
   "minNative": "1.43.0",
   "apkSize": 54605044,
-  "sig": "uTsUER2ir5rgXLB4InaUmlZYNUZf6E4X3nmq6BjwzlxyoxcBo+Cn39eRaJzSZyHQygSIZbwF/zEDHegbe8XTaQ=="
+  "sig": "ZZPeZnm1Woa4L55fD3cuFe6nA0yLMCsngnT3wipkKfQc3gNWF55V9OndRS2LozpW+S0zUyZmbnff5f6qFxKJ7g=="
 }

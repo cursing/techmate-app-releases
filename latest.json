@@ -1,10 +1,10 @@
 {
-  "version": "1.43.7",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.7/bundle.zip",
-  "sha256": "e5de8e4042741d0b2501e0c465a096204e15bbf938638a8246431ac1ea5663e5",
-  "notes": "Μηνύματα που περιμένουν απάντηση, θέματα Δίκτυο και Κυψέλη, χρωματιστή κάτω μπάρα, όλα τα κουμπιά πίσω δουλεύουν",
+  "version": "1.43.8",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.8/bundle.zip",
+  "sha256": "151a26d7b59f1f1dad94e8813f4350fddd56c13b67ef44848d8fa6fd7124973e",
+  "notes": "Κουμπί + για κλήση, μήνυμα, προσφορά, ραντεβού και πληρωμή, κάρτα Starlink στα Δίκτυα, email φτιάχτηκε",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.0/TechMate-1.43.0.apk",
   "minNative": "1.43.0",
   "apkSize": 54605044,
-  "sig": "9VXhBv8j5XiFRZo57f8PFpYhXI/O+x3e+dmMRNLFZLCZaUV8tvdJ+yEhqLnsBNjR1AMi1xnP8Rajf0mVIvp/MQ=="
+  "sig": "ajUUhqxBIETcv9Ov66YNa9u32+D8CWMeJBaZ2EoYRf05Lv3cczCYUsMpIKQINxi3t6mgVSUJGDROpuPtMtmlCw=="
 }

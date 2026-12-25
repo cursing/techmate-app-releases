@@ -1,10 +1,10 @@
 {
-  "version": "1.43.8",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.8/bundle.zip",
-  "sha256": "151a26d7b59f1f1dad94e8813f4350fddd56c13b67ef44848d8fa6fd7124973e",
-  "notes": "Κουμπί + για κλήση, μήνυμα, προσφορά, ραντεβού και πληρωμή, κάρτα Starlink στα Δίκτυα, email φτιάχτηκε",
+  "version": "1.43.9",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.9/bundle.zip",
+  "sha256": "5f8d4ad60f78aa85d59c887f9fd190c475f80716996e1a61e9e4b539721da191",
+  "notes": "Νέα μπάρα κύλισης και ρυθμιστής φόντου: πόσο μαύρο ή κίτρινο θα είναι. Ρυθμίσεις → Εμφάνιση και ήχοι.",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.0/TechMate-1.43.0.apk",
   "minNative": "1.43.0",
   "apkSize": 54605044,
-  "sig": "ajUUhqxBIETcv9Ov66YNa9u32+D8CWMeJBaZ2EoYRf05Lv3cczCYUsMpIKQINxi3t6mgVSUJGDROpuPtMtmlCw=="
+  "sig": "/uPQyUuZvRKOqmS91O4LZIr9x3m4NZeW6P6+Kzb068jz3WRellONyU0xguHHaGkIaXt4h98TsNUuJCinmX4XQA=="
 }

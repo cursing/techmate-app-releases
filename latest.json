@@ -1,10 +1,10 @@
 {
-  "version": "1.43.9",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.9/bundle.zip",
-  "sha256": "5f8d4ad60f78aa85d59c887f9fd190c475f80716996e1a61e9e4b539721da191",
-  "notes": "Νέα μπάρα κύλισης και ρυθμιστής φόντου: πόσο μαύρο ή κίτρινο θα είναι. Ρυθμίσεις → Εμφάνιση και ήχοι.",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.43.0/TechMate-1.43.0.apk",
-  "minNative": "1.43.0",
-  "apkSize": 54605044,
-  "sig": "/uPQyUuZvRKOqmS91O4LZIr9x3m4NZeW6P6+Kzb068jz3WRellONyU0xguHHaGkIaXt4h98TsNUuJCinmX4XQA=="
+  "version": "1.44.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.44.0/bundle.zip",
+  "sha256": "8ac9439720343c732bdfe3a42a6b09081015bf659c09f7ed012d373680c1af50",
+  "notes": "Πιο ασφαλής εφαρμογή: χρειάζεται μία εγκατάσταση APK. Πάτησε «Εγκατάσταση» πάνω στην παλιά, μην την απεγκαταστήσεις πρώτα.",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.44.0/TechMate-1.44.0.apk",
+  "minNative": "1.44.0",
+  "apkSize": 52218245,
+  "sig": "GP30/BNAvb7/qOoR12wNcizuBuNalth6BVotHMpO0NGmdEqsahsoQCEOzs+AixzUr7E40/gmWT12UmFUUzWMvw=="
 }

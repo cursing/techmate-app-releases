@@ -1,10 +1,10 @@
 {
-  "version": "1.45.2",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.45.2/bundle.zip",
-  "sha256": "dc5cbab5c6b479af6942c1cc75489968c8b0f2ec7417d95694d3c8b4bccda94b",
-  "notes": "Δίκτυα πελατών: πατάς Router, Switch ή WiFi και βλέπεις συσκευές, θύρες και φόρτο. Επανεκκίνηση και ρεύμα θύρας με «Σίγουρα;».",
+  "version": "1.45.3",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.45.3/bundle.zip",
+  "sha256": "8712c3064dfb6a03af439e7ac869495959b5e2c3d5260158faf1d6fd96f5c7d3",
+  "notes": "Κάμερες και καταγραφικά (Hikvision, Dahua) στα Δίκτυα πελατών",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.45.0/TechMate-1.45.0.apk",
   "minNative": "1.45.0",
   "apkSize": 52222701,
-  "sig": "HJOTHBUEsbJfRvGOSjwJ+TNORTuwODqq3CV25Zg4xk7HJdPDqzV1hXVebWI7aZEurGP2ZsiumGKQ26CM/Klmqw=="
+  "sig": "T6gsDP1R+BV7c+ccLM2uWhpAmRlgl6YtPaZ1uXBsmNeqFm3PFp/qi+1ykMOrFi/sgCTWoewIPtvEEPK+Sva4JA=="
 }

@@ -1,10 +1,10 @@
 {
-  "version": "1.45.1",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.45.1/bundle.zip",
-  "sha256": "c7e343e1fa6493898521b174c65554862d1240830e2056840d5b7803a1b13364",
-  "notes": "Διακόπτης ειδοποιήσεων στα Δίκτυα πελατών: κλείσιμο για 1 ώρα, 3 ώρες, μέχρι αύριο ή μέχρι να τις ανοίξεις.",
+  "version": "1.45.2",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.45.2/bundle.zip",
+  "sha256": "dc5cbab5c6b479af6942c1cc75489968c8b0f2ec7417d95694d3c8b4bccda94b",
+  "notes": "Δίκτυα πελατών: πατάς Router, Switch ή WiFi και βλέπεις συσκευές, θύρες και φόρτο. Επανεκκίνηση και ρεύμα θύρας με «Σίγουρα;».",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.45.0/TechMate-1.45.0.apk",
   "minNative": "1.45.0",
   "apkSize": 52222701,
-  "sig": "4i0H20CIyVDqsdbMNnoltoBHPd02nFqs9vLXGutbwYYqkijgsqWrrSzqQZfjB6/POfEYVb4VDKLZU9CuQ8oUKA=="
+  "sig": "HJOTHBUEsbJfRvGOSjwJ+TNORTuwODqq3CV25Zg4xk7HJdPDqzV1hXVebWI7aZEurGP2ZsiumGKQ26CM/Klmqw=="
 }

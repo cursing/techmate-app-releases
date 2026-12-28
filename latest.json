@@ -1,10 +1,10 @@
 {
-  "version": "1.47.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.47.0/bundle.zip",
-  "sha256": "e22dae9567aa0bedb3cb73c64395f1e6dc6a774d09ef3044fe940a0bd66132ad",
-  "notes": "AI βοηθός: link, φωτογραφία ή μοντέλο προϊόντος, αποθήκη, τιμές προμηθευτών, προδιαγραφές και manual, δεύτερο AI. Σωστός τίτλος από Skroutz.",
+  "version": "1.47.1",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.47.1/bundle.zip",
+  "sha256": "ff0dd3cb6dd73f71faebafe7a212f06d38c96e88307ff3c38fbddc0842c8cb67",
+  "notes": "AI βοηθός: ρωτά πρώτα τι θέλεις με το link, διαλέγει μόνος του AI, ήχοι, δική σου τιμή και σχόλια. Καθαρισμός παλιών δεδομένων ανά είδος, με ειδοποίηση.",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.46.0/TechMate-1.46.0.apk",
   "minNative": "1.46.0",
   "apkSize": 52241961,
-  "sig": "RI2IypG5XsuRZ/T0kEAsXYeExBKf7AyhijAj4GziATSkltvZ56KsiKGZI2j2MBYPunBSDq+fMgLWW0Lcw1Fexg=="
+  "sig": "1l0RLrTi7g9o8F4mv+lBamMCDPJ0IsLBU3/dFTAImLVr96gpFcQXPPExAuh7taEP9+2vb896ksxD36aX9+c7tw=="
 }

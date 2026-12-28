@@ -1,10 +1,10 @@
 {
-  "version": "1.46.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.46.0/bundle.zip",
-  "sha256": "bc8dbdd645dd2aaa9b6e9ee2a0270a2af31d4b1565b9a93ac755566d20683cdd",
-  "notes": "Νέο προϊόν στον κατάλογο από link του Skroutz. Ένταση ήχων στα widget.",
+  "version": "1.47.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.47.0/bundle.zip",
+  "sha256": "e22dae9567aa0bedb3cb73c64395f1e6dc6a774d09ef3044fe940a0bd66132ad",
+  "notes": "AI βοηθός: link, φωτογραφία ή μοντέλο προϊόντος, αποθήκη, τιμές προμηθευτών, προδιαγραφές και manual, δεύτερο AI. Σωστός τίτλος από Skroutz.",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.46.0/TechMate-1.46.0.apk",
   "minNative": "1.46.0",
   "apkSize": 52241961,
-  "sig": "4n9UMdF6iHbkQXaGWz3TB7uwmjbcUdJslKFIynaec8qBPFJzr6JfzOE5FC1TD4VTi1b1bRGTCunrIEeNk1iTkA=="
+  "sig": "RI2IypG5XsuRZ/T0kEAsXYeExBKf7AyhijAj4GziATSkltvZ56KsiKGZI2j2MBYPunBSDq+fMgLWW0Lcw1Fexg=="
 }

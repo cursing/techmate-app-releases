@@ -1,10 +1,10 @@
 {
-  "version": "1.48.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.48.0/bundle.zip",
-  "sha256": "2b6da1720583c32e988b311983b9bfb34ef68900547a6734f67f6cdc34a13a14",
-  "notes": "Ο βοηθός ψάχνει και στο ίντερνετ (πιο φθηνή τιμή, τεχνικές αναφορές, φωτογραφία σειριακού). Πιο γρήγορη φωνή στο widget. Το ημερολόγιο γυρίζει μόνο του στον τωρινό μήνα.",
+  "version": "1.49.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.49.0/bundle.zip",
+  "sha256": "6161a839f5c1d1fffbef8f9a59195881c162b6b63867f5e004cec1824c8e6884",
+  "notes": "Συνδρομές πελατών, πρώτος κωδικός στην καρτέλα πελάτη, ο βοηθός μαθαίνει από εσένα, φίλτρο «Όλα» στην Αρχική",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.48.0/TechMate-1.48.0.apk",
   "minNative": "1.48.0",
   "apkSize": 52280969,
-  "sig": "kdc76IQEFPyb+7xmeTODEZEoCIUy61GL+wXOv2/U3RB1NTBRYyoKDDXIj1JABpUzE4XvgoOnsCbYsV6bv/oaag=="
+  "sig": "lKiW9tgAzxzvb3a5ZA9TznzNXV4brPRuDfDEKkEJOWBu8JReSMohCT7sCsMWsBp1C8iCNYj8a1iEvZRwdtIbKA=="
 }

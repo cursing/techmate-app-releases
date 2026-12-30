@@ -1,10 +1,10 @@
 {
-  "version": "1.50.0",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.0/bundle.zip",
-  "sha256": "c2d6bc90b436ef0ee3e10945da6861ef5ef1e58dcb30ae957ea633cefa0601a1",
-  "notes": "Κάθε ειδοποίηση έρχεται μία φορά και ανοίγει το σωστό σημείο, αλλαγή WiFi, Συνδρομές με αναζήτηση πελάτη",
+  "version": "1.50.1",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.1/bundle.zip",
+  "sha256": "15c555d96ccedc2619bcb1ad0131e359119d24aebe831d63a38adb4be0b34795",
+  "notes": "Ένα AI παντού, με άδειες ανά περιοχή. Σύνδεση του βοηθού στον υπολογιστή από τις Ρυθμίσεις",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.0/TechMate-1.50.0.apk",
   "minNative": "1.50.0",
   "apkSize": 52374783,
-  "sig": "sGG7ytz8Dd37ih61w5VBjYZPVopjvZuk1zi0MwpzSz4wicpRBeDve/ZahP3VaA1xhrY2jPgleHa5uCaXPulM9w=="
+  "sig": "xZgh6TXvL9oBFCnIOFxZDITuv82N3LiXzNYF/4CkZmF5vEqKPbhJIU8h7KUYa7id7H5IjeW5jdiPiP+YsPFNOg=="
 }

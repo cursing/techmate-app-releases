@@ -1,10 +1,10 @@
 {
-  "version": "1.50.1",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.1/bundle.zip",
-  "sha256": "15c555d96ccedc2619bcb1ad0131e359119d24aebe831d63a38adb4be0b34795",
-  "notes": "Ένα AI παντού, με άδειες ανά περιοχή. Σύνδεση του βοηθού στον υπολογιστή από τις Ρυθμίσεις",
+  "version": "1.50.2",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.2/bundle.zip",
+  "sha256": "57c66dd968885778b329c9f9b9f262f40c1ee88c8ed4584a994d321a385de397",
+  "notes": "Ό,τι έχει το desktop και στο κινητό: 3 σπίτια, διαγραφές, τιμές από Excel, σάρωση αποθήκης, αντίγραφα. Τίποτα κάτω από τα κουμπιά",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.0/TechMate-1.50.0.apk",
   "minNative": "1.50.0",
   "apkSize": 52374783,
-  "sig": "xZgh6TXvL9oBFCnIOFxZDITuv82N3LiXzNYF/4CkZmF5vEqKPbhJIU8h7KUYa7id7H5IjeW5jdiPiP+YsPFNOg=="
+  "sig": "78HkquhNQlG3tX+8b5oiZIaPxElNWBkttHCQM9A2PtfqgwMaAQmm5PhfEXIEeaxkMEf1h93gzeNAPDK1UyS4Jw=="
 }

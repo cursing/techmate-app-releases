@@ -1,10 +1,10 @@
 {
-  "version": "1.49.1",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.49.1/bundle.zip",
-  "sha256": "032302b4684ae3106dbcefea3b4ce7cfb9a5cab58af2088b124d87037c0b11fb",
-  "notes": "Κουμπιά κατηγοριών στον κατάλογο με χρώματα, πακέτα συνδρομής Basic, Medium, Advanced, λήξεις και όροι, σχέδιο σπιτιού με δωμάτια, νέα οργάνωση στα Δίκτυα πελατών",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.48.0/TechMate-1.48.0.apk",
-  "minNative": "1.48.0",
-  "apkSize": 52280969,
-  "sig": "KI7WXJYQgXrwsEUXzJEb7ieHKNTAtKUNZLz6WZsnkVwaf2NUJcaVL4FPkQOSwgHplmwkIn1bcU0/Z3oIqVmwHw=="
+  "version": "1.50.0",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.0/bundle.zip",
+  "sha256": "c2d6bc90b436ef0ee3e10945da6861ef5ef1e58dcb30ae957ea633cefa0601a1",
+  "notes": "Κάθε ειδοποίηση έρχεται μία φορά και ανοίγει το σωστό σημείο, αλλαγή WiFi, Συνδρομές με αναζήτηση πελάτη",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.0/TechMate-1.50.0.apk",
+  "minNative": "1.50.0",
+  "apkSize": 52374783,
+  "sig": "sGG7ytz8Dd37ih61w5VBjYZPVopjvZuk1zi0MwpzSz4wicpRBeDve/ZahP3VaA1xhrY2jPgleHa5uCaXPulM9w=="
 }

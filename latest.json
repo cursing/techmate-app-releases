@@ -1,10 +1,10 @@
 {
-  "version": "1.50.5",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.5/bundle.zip",
-  "sha256": "e1200b741888896e9534fc5a16b37907ba18be177dd26d9ec17cd760c37e2d11",
-  "notes": "Κεραίες ζεύξης από λίστα, όνομα κάθε μηχανήματος πάνω στη ζωγραφιά, αυτόματο όνομα σε νέο εικονίδιο στα Προσχέδια",
+  "version": "1.50.6",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.6/bundle.zip",
+  "sha256": "7fb89d09c784327a1d4ffe35eaf37b9982362f008b402af8e2ccbc30fb1d365a",
+  "notes": "Άδειες για τις νέες επιλογές δικτύων του πελάτη",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.0/TechMate-1.50.0.apk",
   "minNative": "1.50.0",
   "apkSize": 52374783,
-  "sig": "eLGuWuZtcv0zyrEynRm0O+uCzZGOFykm+92+Q5e5CVcF+BJgqP8OpDgfND0QtGLdkC+1/3BUSZj90zk/V+xj3w=="
+  "sig": "I/72Pb+EKTs0BRiCd6UP0Z3Hknq2dM7wovnRRycN3e1sZyEapB6Sbv0P4WDA/+qfllEokJfb7/8rDfw/K5vXVQ=="
 }

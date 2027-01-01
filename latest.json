@@ -1,10 +1,10 @@
 {
-  "version": "1.50.3",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.3/bundle.zip",
-  "sha256": "db75fa23444f2ab57f8d48c89106392477777eeb6ed31dc3dfddb85ef82677ac",
-  "notes": "Καρτέλα συνεργάτη: logo προμηθευτών, τιμολόγια, αγορές για μένα, δικά σου αρχεία με αντιστοίχηση, νέα χρώματα",
+  "version": "1.50.4",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.4/bundle.zip",
+  "sha256": "c5c84976140b1159fb97a46aa8c27326383529db569db1bfa809ccb994692a08",
+  "notes": "Σύγκριση τιμών με Ξεκίνα και Σταμάτα, ΦΠΑ ανά προμηθευτή, logo προμηθευτών, Επικόλληση στον κατάλογο, κεραίες και Starlink, κουμπιά στα Δίκτυα πελατών",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.0/TechMate-1.50.0.apk",
   "minNative": "1.50.0",
   "apkSize": 52374783,
-  "sig": "4wed1QBjM+pZgv3iu1PMal3BDMGE7Vimygj3XjT0iJOqkeu7OMsM9sWUYI/h1iE3RF23pRwEML8FLP2jamqlAw=="
+  "sig": "aWipiG/daA2Kxi7exJujoLu/Khj7W+y7LAcTN/NzGD7p1SuX6DNqFR9aR3CPVPEX2PXi349h/aP+yzBSo+fRUw=="
 }

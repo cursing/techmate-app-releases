@@ -1,10 +1,10 @@
 {
-  "version": "1.50.4",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.4/bundle.zip",
-  "sha256": "c5c84976140b1159fb97a46aa8c27326383529db569db1bfa809ccb994692a08",
-  "notes": "Σύγκριση τιμών με Ξεκίνα και Σταμάτα, ΦΠΑ ανά προμηθευτή, logo προμηθευτών, Επικόλληση στον κατάλογο, κεραίες και Starlink, κουμπιά στα Δίκτυα πελατών",
+  "version": "1.50.5",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.5/bundle.zip",
+  "sha256": "e1200b741888896e9534fc5a16b37907ba18be177dd26d9ec17cd760c37e2d11",
+  "notes": "Κεραίες ζεύξης από λίστα, όνομα κάθε μηχανήματος πάνω στη ζωγραφιά, αυτόματο όνομα σε νέο εικονίδιο στα Προσχέδια",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.0/TechMate-1.50.0.apk",
   "minNative": "1.50.0",
   "apkSize": 52374783,
-  "sig": "aWipiG/daA2Kxi7exJujoLu/Khj7W+y7LAcTN/NzGD7p1SuX6DNqFR9aR3CPVPEX2PXi349h/aP+yzBSo+fRUw=="
+  "sig": "eLGuWuZtcv0zyrEynRm0O+uCzZGOFykm+92+Q5e5CVcF+BJgqP8OpDgfND0QtGLdkC+1/3BUSZj90zk/V+xj3w=="
 }

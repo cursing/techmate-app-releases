@@ -1,10 +1,10 @@
 {
-  "version": "1.50.8",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.8/bundle.zip",
-  "sha256": "66e085e94be8ae8f9ce5c3019ed340643ad7ace86597f54c68ee4007c5faf597",
-  "notes": "Λογότυπο παντού και στα widget, κλειστές λίστες, προμηθευτές, Συνδρομές, Δίκτυα, χώρος cloud, μηδενισμός αρνητικών",
+  "version": "1.50.9",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.9/bundle.zip",
+  "sha256": "b8406ee607545df7a8133b5a647bf8d5ce200083b57afddae13fd4e3f3b05485",
+  "notes": "Το λογότυπο TechMate στην οθόνη φόρτωσης",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.8/TechMate-1.50.8.apk",
   "minNative": "1.50.8",
   "apkSize": 52493267,
-  "sig": "xzCxPEymaQDYwfBe8s1Agp2ZRnGgPY6MBV2+gzzmH3b26TQEAR41hsyjDp0e34oX8kUyPGDHb0lJtXb5uzGZMQ=="
+  "sig": "D66Xd08BFaNvB1zbTyAx4TuZe+gTuURn4oKphURqtqoUC7PQWnZjkBosGt4t/1eKP5SD474i+wcDwFRG0gKL/A=="
 }

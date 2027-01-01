@@ -1,10 +1,10 @@
 {
-  "version": "1.50.7",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.7/bundle.zip",
-  "sha256": "407d56ac1f824920804f4238c5520fab5aad1d7ed8941a945b6bb991d3d305b9",
-  "notes": "Το τεστ ταχύτητας του πελάτη γίνεται από το router (UniFi)",
-  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.0/TechMate-1.50.0.apk",
-  "minNative": "1.50.0",
-  "apkSize": 52374783,
-  "sig": "LmxdFCIYIVUcYQ36D6DTQgY7WJ09y2W2Ba4RqYekKjJ2ONGmNoIuYanlV2h67ZCneZOCEoY/wT0PaLDrD4n38Q=="
+  "version": "1.50.8",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.8/bundle.zip",
+  "sha256": "66e085e94be8ae8f9ce5c3019ed340643ad7ace86597f54c68ee4007c5faf597",
+  "notes": "Λογότυπο παντού και στα widget, κλειστές λίστες, προμηθευτές, Συνδρομές, Δίκτυα, χώρος cloud, μηδενισμός αρνητικών",
+  "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.8/TechMate-1.50.8.apk",
+  "minNative": "1.50.8",
+  "apkSize": 52493267,
+  "sig": "xzCxPEymaQDYwfBe8s1Agp2ZRnGgPY6MBV2+gzzmH3b26TQEAR41hsyjDp0e34oX8kUyPGDHb0lJtXb5uzGZMQ=="
 }

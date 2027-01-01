@@ -1,10 +1,10 @@
 {
-  "version": "1.50.6",
-  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.6/bundle.zip",
-  "sha256": "7fb89d09c784327a1d4ffe35eaf37b9982362f008b402af8e2ccbc30fb1d365a",
-  "notes": "Άδειες για τις νέες επιλογές δικτύων του πελάτη",
+  "version": "1.50.7",
+  "zip": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.7/bundle.zip",
+  "sha256": "407d56ac1f824920804f4238c5520fab5aad1d7ed8941a945b6bb991d3d305b9",
+  "notes": "Το τεστ ταχύτητας του πελάτη γίνεται από το router (UniFi)",
   "apk": "https://raw.githubusercontent.com/cursing/techmate-app-releases/main/v1.50.0/TechMate-1.50.0.apk",
   "minNative": "1.50.0",
   "apkSize": 52374783,
-  "sig": "I/72Pb+EKTs0BRiCd6UP0Z3Hknq2dM7wovnRRycN3e1sZyEapB6Sbv0P4WDA/+qfllEokJfb7/8rDfw/K5vXVQ=="
+  "sig": "LmxdFCIYIVUcYQ36D6DTQgY7WJ09y2W2Ba4RqYekKjJ2ONGmNoIuYanlV2h67ZCneZOCEoY/wT0PaLDrD4n38Q=="
 }
